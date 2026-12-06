@@ -15,9 +15,24 @@ The owner said the first Shorts look too similar and too plain. Every Short from
   - Accents: teal #19D3C5, warm orange #FF8A3D, gold #FFC94A, with soft white text.
   - Purple may only appear as a small accent of the PsychoBytes logo. Each Short gets its own accent mix, so the videos don't look identical.
 - **Speak faster.** Voice speed is about 1.2 (Kokoro), or about 10–15% faster than normal if using the cloned voice. Keep gaps between lines short (≤0.15 s).
-- **Use the owner's own cloned voice** once `voice/owner_ref.wav` exists in this repo. The clone is built with OpenVoice v2 (MIT license), from the owner's own recording.
+- **Use the owner's own cloned voice** once `voice/owner_ref.wav` exists in this repo. The clone is built with OpenVoice v2 (MIT license), from the owner's own recording (he may record in mixed Urdu-English; the Shorts themselves stay in English).
   - Until that file exists, use Kokoro `bm_george` at speed 1.2.
 - **Vary the format.** Don't reuse the same layout as the previous Short; change the set, camera moves and graphic style each day.
+- **Edit like a professional video editor.**
+  - Hook on screen and in the voice within the first second. Cut every 1.5–2.5 s.
+  - Add whoosh/pop sound effects on cuts and reveals, and a beat-matched music bed ducked under the voice.
+  - Use zoom punches on key words, and end on a loop back to the hook.
+  - Before uploading, ask: "would a pro editor ship this?"
+- **Full SEO on every upload (goal: viral).**
+  - **YouTube title** (≤60 chars): the search keyword first, then curiosity, then 🧠 and #shorts. Example: "Why You Overthink at Night (Psychology) 🧠 #shorts".
+  - **YouTube description:**
+    - Line 1 repeats the main keyword in a natural sentence. Line 2 is a question that drives comments.
+    - Then sources, then "Follow @PsychoBytesDaily for daily psychology facts.", then 3–5 hashtags (#psychology #psychologyfacts plus topic tags) and #shorts.
+  - **YouTube tags:** 10–15 tags, mixing the exact keyword, long-tail phrases people search ("why do i overthink at night"), and broad tags (psychology, psychology facts, mental health facts, human behavior).
+  - **Instagram caption:**
+    - Keyword-rich first line (Instagram search reads captions), a comment-bait question, and "Save this / send to someone who…".
+    - Then the follow line, and 8–10 hashtags mixing big (#psychology), medium (#psychologyfacts) and niche (#overthinking) tags.
+  - **Topic research:** before writing, quickly check what people search for the topic (YouTube/Google autocomplete via WebSearch), and use those exact phrases in the title, the first spoken line and the on-screen title.
 Everything else below (topic rules, sources, captions zone, QA, publishing) still applies.
 
 ## 1. Setup (every run, fresh session)
