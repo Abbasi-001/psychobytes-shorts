@@ -283,3 +283,10 @@ def scent(c, x0, y0, x1, y1, t, a):
             u = i / 20
             c.line_to(x0 + (x1 - x0) * u, y0 + off + (y1 - y0) * u + math.sin(u * 10 + t * 5 + k) * 22)
         c.stroke()
+
+
+def heart(c, x, y, s, col=(1, 0.35, 0.5), a=1.0):
+    if s <= 0.01 or a <= 0: return
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.move_to(0, 0.35); c.curve_to(-1.2, -0.4, -0.5, -1.2, 0, -0.5); c.curve_to(0.5, -1.2, 1.2, -0.4, 0, 0.35)
+    c.set_source_rgba(*col, a); c.fill(); c.restore()
