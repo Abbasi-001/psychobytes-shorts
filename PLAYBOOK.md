@@ -2,6 +2,24 @@
 
 Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_vxN0fg. English psychology-fact Shorts, not made for kids.
 
+## 0. STYLE v2 — owner's standing instructions (2026-12-06). These override older look/voice rules below.
+The owner said the first Shorts look too similar and too plain. Every Short from now on must:
+- **Look 3D, not flat 2D.** Make it a professional 3D Reel, using the `anthropic-skills:faceless-shorts` skill, style **Deep Dive 3D** (three.js).
+  - Use sculpted 3D characters, lit 3D sets, a moving camera (push-ins, orbits, dolly moves), and shallow depth of field.
+  - Render in the cloud with `SOFTWARE_GL=1 QS='&res=0.6&aa=0&shadow=1024' FPS=24`. Allow about 30 minutes, and start early.
+- **Use motion graphics and keyframes.**
+  - Every cut has animated elements: titles that slide or scale in on their word, number counters, icons that draw on, and light sweeps.
+  - Use eased keyframes (ease-in/out and overshoot) and kinetic captions. Avoid static frames; something should move at all times.
+- **Use a new, professional color palette.**
+  - Replace the purple-heavy look with deep navy/charcoal backgrounds (#0B1020 to #141A2E).
+  - Accents: teal #19D3C5, warm orange #FF8A3D, gold #FFC94A, with soft white text.
+  - Purple may only appear as a small accent of the PsychoBytes logo. Each Short gets its own accent mix, so the videos don't look identical.
+- **Speak faster.** Voice speed is about 1.2 (Kokoro), or about 10–15% faster than normal if using the cloned voice. Keep gaps between lines short (≤0.15 s).
+- **Use the owner's own cloned voice** once `voice/owner_ref.wav` exists in this repo. The clone is built with OpenVoice v2 (MIT license), from the owner's own recording.
+  - Until that file exists, use Kokoro `bm_george` at speed 1.2.
+- **Vary the format.** Don't reuse the same layout as the previous Short; change the set, camera moves and graphic style each day.
+Everything else below (topic rules, sources, captions zone, QA, publishing) still applies.
+
 ## 1. Setup (every run, fresh session)
 `bash setup.sh` (installs kokoro-onnx, pycairo, pillow; downloads the Kokoro voice from GitHub releases).
 
@@ -14,7 +32,7 @@ Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_v
 - Every fact MUST come from a real, reputable source you looked up today (peer-reviewed paper, meta-analysis, university or APA/BPS page). Write sources into `sources.md` inside the short folder. If a popular "fact" is a myth or weakly supported, do not use it. No medical advice, no "dark psychology manipulation" tricks, no stereotypes stated as rules (say "on average").
 
 ## 3. Script rules (viral structure)
-- 30–45 s, ~90–110 words. British male voice `bm_george`, speed 1.08–1.1.
+- 30–45 s, ~100–120 words (faster voice, see section 0). Voice per section 0 (owner clone, else `bm_george` speed 1.2).
 - Line 1 = the hook, spoken in the first 1–2 s: a curiosity gap or a direct "you" question ("You think everyone noticed? They didn't.").
 - Escalate: study/number → the surprising result → the name of the effect → a relatable takeaway.
 - Last line loops back to the hook or says "Follow PsychoBytes for part two."
