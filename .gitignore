@@ -1,0 +1,3 @@
+*.wav
+*.part.mp4
+__pycache__/
