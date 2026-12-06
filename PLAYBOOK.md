@@ -17,6 +17,10 @@ The owner said the first Shorts look too similar and too plain. Every Short from
 - **Speak faster.** Voice speed is about 1.2 (Kokoro), or about 10–15% faster than normal if using the cloned voice. Keep gaps between lines short (≤0.15 s).
 - **Use the owner's own cloned voice** once the clone is ready (owner sent a clean 60 s sample on 2026-12-06; kept private, NOT in this public repo; the OpenVoice model weights are on HuggingFace, which the cloud sandbox cannot reach, so they still need fetching via the owner's laptop). The clone is built with OpenVoice v2 (MIT license), from the owner's own recording (he may record in mixed Urdu-English; the Shorts themselves stay in English).
   - Until that file exists, use Kokoro `bm_george` at speed 1.2.
+- **Characters: adopt (partly) the owner's reference style.** The reference is a viral stick-cartoon look (100M+ views): a big round white head, thick black ink outline, a simple stick or hoodie body, very readable expressions, warm muted lighting (candle/lamp glow, browns, beige), and detailed lived-in rooms.
+  - Blend it: use these 2D ink-outline characters inside lit 3D sets with a moving camera. That is the faceless-shorts **Tall Tale 3D** style; prefer it for story-like topics, and keep Deep Dive 3D for brain/body explainers.
+  - Use warm, moody room lighting for the scene, with the brand accents (teal/orange/gold) on titles and graphics only.
+  - Create an ORIGINAL recurring PsychoBytes mascot (own face shape detail, outfit and colour accent). Never copy the reference creator's characters or scenes.
 - **Vary the format.** Don't reuse the same layout as the previous Short; change the set, camera moves and graphic style each day.
 - **Edit like a professional video editor.**
   - Hook on screen and in the voice within the first second. Cut every 1.5–2.5 s.
