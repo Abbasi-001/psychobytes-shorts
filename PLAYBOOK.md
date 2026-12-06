@@ -15,7 +15,7 @@ The owner said the first Shorts look too similar and too plain. Every Short from
   - Accents: teal #19D3C5, warm orange #FF8A3D, gold #FFC94A, with soft white text.
   - Purple may only appear as a small accent of the PsychoBytes logo. Each Short gets its own accent mix, so the videos don't look identical.
 - **Speak faster.** Voice speed is about 1.2 (Kokoro), or about 10–15% faster than normal if using the cloned voice. Keep gaps between lines short (≤0.15 s).
-- **Use the owner's own cloned voice** once `voice/owner_ref.wav` exists in this repo. The clone is built with OpenVoice v2 (MIT license), from the owner's own recording (he may record in mixed Urdu-English; the Shorts themselves stay in English).
+- **Use the owner's own cloned voice** once the clone is ready (owner sent a clean 60 s sample on 2026-12-06; kept private, NOT in this public repo; the OpenVoice model weights are on HuggingFace, which the cloud sandbox cannot reach, so they still need fetching via the owner's laptop). The clone is built with OpenVoice v2 (MIT license), from the owner's own recording (he may record in mixed Urdu-English; the Shorts themselves stay in English).
   - Until that file exists, use Kokoro `bm_george` at speed 1.2.
 - **Vary the format.** Don't reuse the same layout as the previous Short; change the set, camera moves and graphic style each day.
 - **Edit like a professional video editor.**
