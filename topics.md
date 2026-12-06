@@ -4,3 +4,4 @@
 | 2026-12-06 | 3 Psychology Facts About Girls (face memory, reading emotions, smell) | 3 facts | https://youtube.com/shorts/8H_MNfkJ4jY |
 | 2026-12-06 | The Spotlight Effect (Gilovich 2000, Cornell T-shirt study) | named effect | https://youtube.com/shorts/K7iGJ70DFYY (uploaded PRIVATE as Zapier test) |
 | 2026-12-06 | The Doorway Effect (Radvansky 2011) | named effect | script only, not made |
+| 2026-12-06 | Day 1: 7 Psychology Facts About People You Get Wrong (liking gap, beautiful mess, gratitude, strangers, harsh-judgement, doorway, own name) | 7 facts | https://youtube.com/shorts/jWXrL9DNcV4 ; Instagram pending |
