@@ -1,0 +1,36 @@
+# Content plan (owner's list) — follow in order
+
+Each daily run takes the FIRST day below whose box is not ticked, makes that Short, then ticks it `[x]` with the date and links.
+Keep every claim evidence-based: if a title promises "signs" or "facts", use only points supported by research you found today, say "research suggests" where evidence is modest, and drop any point you cannot source. "Manipulation" topics are about recognising and protecting yourself, never how to manipulate. No diagnosing people.
+
+- [ ] DAY 1: 7 Psychological Facts About Human Behaviour
+- [ ] DAY 2: Why Do We Overthink at Night?
+- [ ] DAY 3: Why Silence Makes People Uncomfortable
+- [ ] DAY 4: The Psychology of Quiet People
+- [ ] DAY 5: Why We Remember Embarrassing Moments
+- [ ] DAY 6: Why Time Feels Faster As We Grow Older
+- [ ] DAY 7: The Psychology of First Impressions
+- [ ] DAY 8: 5 Signs Someone Is Secretly Manipulating You
+- [ ] DAY 9: Why People Give Silent Treatment
+- [ ] DAY 10: The Psychology of Jealous People
+- [ ] DAY 11: How Manipulators Make You Doubt Yourself
+- [ ] DAY 12: Why People Suddenly Become Distant
+- [ ] DAY 13: 5 Signs of a Fake Friend
+- [ ] DAY 14: Why Some People Love Being Alone
+- [ ] DAY 15: Why We Get Attached to People So Quickly
+- [ ] DAY 16: Why We Miss People Who Hurt Us
+- [ ] DAY 17: The Psychology of Unrequited Love
+- [ ] DAY 18: Why Some People Hide Their Feelings
+- [ ] DAY 19: Why We Keep Checking Our Phone for One Person
+- [ ] DAY 20: The Psychology of Emotional Attachment
+- [ ] DAY 21: Why Being Ignored Hurts So Much
+- [ ] DAY 22: The Baader-Meinhof Phenomenon
+- [ ] DAY 23: Why Your Brain Creates False Memories
+- [ ] DAY 24: The Spotlight Effect Explained  (a version already exists: shorts/2026-12-06-spotlight-effect, uploaded PRIVATE on YouTube as K7iGJ70DFYY — make a fresh, better one)
+- [ ] DAY 25: Why Music Triggers Old Memories
+- [ ] DAY 26: The Psychology of Procrastination
+- [ ] DAY 27: Why Your Brain Focuses on Negative Thoughts
+- [ ] DAY 28: The Mere Exposure Effect
+- [ ] DAY 29: 10 Psychological Facts That Will Blow Your Mind
+
+After DAY 29 is done, go back to choosing new topics yourself (PLAYBOOK step 2).

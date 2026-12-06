@@ -6,6 +6,8 @@ Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_v
 `bash setup.sh` (installs kokoro-onnx, pycairo, pillow; downloads the Kokoro voice from GitHub releases).
 
 ## 2. Pick today's topic
+- FIRST check `content_plan.md`: if any day is unticked, today's topic is the first unticked day (use its title as the angle). Tick it after publishing. Only when the plan is finished, choose topics yourself as below.
+- List titles ("7 facts", "10 facts") may run up to 58 s; keep each fact to one short line.
 - Read `topics.md`. Never repeat a topic or a fact already listed.
 - Rotate formats so the channel stays varied: (a) one named effect ("The Spotlight Effect"), (b) "3 facts about X" lists (girls, boys, introverts, sleep, dreams, love, memory, eye contact, body language...), (c) "Why do you... ?" everyday mysteries (forget names, cringe at 3am, crave sugar when sad).
 - Prefer topics viewers relate to personally: relationships, attraction, friendship, memory, habits, sleep, emotions, social behaviour.
