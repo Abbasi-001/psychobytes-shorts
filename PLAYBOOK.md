@@ -23,6 +23,13 @@ The owner said the first Shorts look too similar and too plain. Every Short from
   - Add whoosh/pop sound effects on cuts and reveals, and a beat-matched music bed ducked under the voice.
   - Use zoom punches on key words, and end on a loop back to the hook.
   - Before uploading, ask: "would a pro editor ship this?"
+- **Must feel human-made, not AI.**
+  - Write like a real creator talking to a friend: contractions, a personal angle ("I used to do this too"), and one small joke or aside.
+  - Avoid AI clichés: no "Did you know", "In today's video", "Let's dive in", "fascinating", "delve", or "the human mind is a mysterious thing".
+  - Vary sentence length and pacing, and include natural pauses. Don't make every line the same length.
+  - Design should look handcrafted: consistent brand, intentional framing, imperfect organic motion (slight camera shake/drift), real-feeling lighting. No generic stock AI imagery and no uncanny faces.
+  - Use the owner's own cloned voice once available; it's the biggest human signal.
+  - Still follow the platforms' rules: on YouTube, tick "altered or synthetic content" only if a Short shows realistic-looking fake people or events. Our stylised 3D animation and the owner's own voice don't need it.
 - **Full SEO on every upload (goal: viral).**
   - **YouTube title** (≤60 chars): the search keyword first, then curiosity, then 🧠 and #shorts. Example: "Why You Overthink at Night (Psychology) 🧠 #shorts".
   - **YouTube description:**
