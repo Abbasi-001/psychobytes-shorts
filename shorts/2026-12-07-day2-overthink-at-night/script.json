@@ -1,0 +1,34 @@
+{
+  "title": "Why You Overthink at Night",
+  "voice": "bm_george",
+  "speed": 1.18,
+  "lead": 0.25,
+  "outro": 1.0,
+  "gap": 0.12,
+  "music": "bounce",
+  "sources": [
+    "Scullin MK et al. (2018), Journal of Experimental Psychology: General, 'The effects of bedtime writing on difficulty falling asleep' (Baylor University; 57 adults aged 18-30, overnight polysomnography; writing a to-do list for 5 minutes before bed led to falling asleep about 9 minutes faster than writing about completed tasks; more specific lists = faster)",
+    "Yoo SS, Gujar N, Hu P, Jolesz FA, Walker MP (2007), Current Biology, 'The human emotional brain without sleep' (UC Berkeley; after ~35 hours awake the amygdala was over 60% more reactive to negative images, with weaker connectivity to the medial prefrontal cortex that normally calms it)",
+    "TIME (2025), 'Why anxiety feels worse at night' and sleep-science explainers: fewer distractions at night; pre-sleep cognitive activity / rumination delays sleep onset (Harvey 2002 cognitive model of insomnia)"
+  ],
+  "lines": [
+    { "text": "It's two A M. Your body is exhausted,", "caps": "It's | 2 AM. | Your body | is exhausted," },
+    { "text": "but your brain just opened forty tabs.", "caps": "but your | brain | just opened | 40 tabs." },
+    { "text": "Yeah. Me too. So here's what's going on.", "gap": 0.1 },
+    { "text": "In the day, noise keeps your mind busy." },
+    { "text": "But at night it's quiet, with nothing to distract you," },
+    { "text": "so your brain starts replaying every unfinished thing." },
+    { "text": "That awkward text. Tomorrow's exam." },
+    { "text": "Something you said in twenty nineteen.", "caps": "Something | you said | in 2019." },
+    { "text": "And being tired makes it worse." },
+    { "text": "In a Berkeley study, after a night with no sleep," },
+    { "text": "the brain's alarm center reacted over sixty percent more,", "caps": "the brain's | alarm center | reacted | over 60% | more," },
+    { "text": "while the part that calms it down barely checked in." },
+    { "text": "So tiny worries start to feel huge." },
+    { "text": "Here's a trick that actually worked in a sleep lab." },
+    { "text": "Take five minutes and write tomorrow's to do list.", "caps": "Take | 5 minutes | and write | tomorrow's | to-do list." },
+    { "text": "People who did it fell asleep about nine minutes faster.", "caps": "People | who did it | fell asleep | about 9 minutes | faster." },
+    { "text": "The paper holds the worries, so your brain doesn't have to." },
+    { "text": "So tonight, write it down, and let your brain clock out.", "gap": 0.3 }
+  ]
+}

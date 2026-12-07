@@ -1,0 +1,4 @@
+# Sources — Day 2: Why You Overthink at Night
+- Scullin MK, Krueger ML, Ballard HK, Pruett N, Bliwise DL (2018). The effects of bedtime writing on difficulty falling asleep. Journal of Experimental Psychology: General. 57 adults (18–30), polysomnography; 5-min to-do list → fell asleep ~9 min faster (~16 vs ~25 min) than writing completed tasks. https://news.web.baylor.edu/news/story/2018/can-writing-your-dos-help-you-doze-baylor-study-suggests-jotting-down-tasks-can
+- Yoo SS, Gujar N, Hu P, Jolesz FA, Walker MP (2007). The human emotional brain without sleep. Current Biology. ~35 h awake → amygdala >60% more reactive, weaker mPFC connectivity. https://newsarchive.berkeley.edu/news/media/releases/2007/10/22_sleeploss.shtml
+- Fewer distractions at night / pre-sleep rumination delays sleep: TIME (2025) "Why anxiety feels worse at night"; Harvey (2002) cognitive model of insomnia.
