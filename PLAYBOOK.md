@@ -89,7 +89,16 @@ QA before upload: look at the contact sheet, nothing overlaps captions, numbers 
 3. Zapier: `execute_zapier_write_action` selected_api `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video`, params:
    video=<raw URL>, title (<70 chars, ends with "🧠 #shorts"), description (2 lines + Sources + "Follow @PsychoBytesDaily for daily psychology facts." + 5 hashtags + #shorts),
    tags (6–8, no #), category_id "27" (Education), privacy_status "public", made_for_kids false, embeddable true, notify_subscribers true, default_language "en", license "youtube".
-4. Append to `topics.md`: date | title | format | YouTube link. Commit and push.
+4. YouTube thumbnail: Zapier `youtube_update_video_thumbnail` (YouTubeV4CLIAPI) with the new video id and the raw URL of `$D/thumb.jpg`.
+5. INSTAGRAM (every Short goes to BOTH platforms): Zapier selected_api `InstagramBusinessCLIAPI`, action `publish_video`, tool_name `instagram_for_business_publish_video`.
+   - Params: video=<raw URL>, caption=<Instagram SEO caption from section 0>, instagramPageId=<resolve with inspect_zapier_actions enum_property "instagramPageId"; pick @psychobytesdaily>.
+   - Default connection: 02360ea6-2032-88aa-936a-4c933ab4783c. If the list is empty under it, try the other Instagram connections from list_zapier_connections.
+   - Cover image: publish_video has no cover field, so the first frame of the video must be the cover design.
+     - If `instagram_for_business_make_api_mutating_request` is available, prefer the Graph API: POST /{ig-user-id}/media with media_type=REELS, video_url=<raw mp4>, cover_url=<raw cover.jpg>, caption.
+     - Then poll status_code until FINISHED, and POST /{ig-user-id}/media_publish with creation_id.
+   - If no Instagram account is listed (the account is not yet Business plus linked to the "PsychoBytes" Facebook Page), skip Instagram, write "Instagram pending: account not linked" in topics.md, and report it.
+   - Then each following day ALSO post the oldest pending Short to Instagram once it works.
+6. Append to `topics.md`: date | title | format | YouTube link | Instagram link. Commit and push.
 
 ## 6. If something fails
 Do not post a half-finished or unchecked video. Retry the failing step once; if it still fails, leave the video committed, add a line "FAILED: <reason>" in topics.md, and report it in the run summary.
