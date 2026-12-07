@@ -2,6 +2,8 @@
 
 Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_vxN0fg. English psychology-fact Shorts, not made for kids.
 
+## DAILY SCHEDULE (owner, 2026-12-07): MAKE task 12:37 PM PKT → video ready + preview sent to owner by 3 PM; POST task 9:52 PM PKT → publishes the ready Short to YouTube + Instagram with thumbnail/cover; recap 6:35 PM.
+
 ## 0. STYLE v2 — owner's standing instructions (2026-12-06). These override older look/voice rules below.
 The owner said the first Shorts look too similar and too plain. Every Short from now on must:
 - **Look 3D, not flat 2D.** Make it a professional 3D Reel, using the `anthropic-skills:faceless-shorts` skill, style **Deep Dive 3D** (three.js).
