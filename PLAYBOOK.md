@@ -43,6 +43,7 @@ The owner said the first Shorts look too similar and too plain. Every Short from
   - Design should look handcrafted: consistent brand, intentional framing, imperfect organic motion (slight camera shake/drift), real-feeling lighting. No generic stock AI imagery and no uncanny faces.
   - Use the owner's own cloned voice once available; it's the biggest human signal.
   - Still follow the platforms' rules: on YouTube, tick "altered or synthetic content" only if a Short shows realistic-looking fake people or events. Our stylised 3D animation and the owner's own voice don't need it.
+- **What works so far (data, 2026-12-07):** "3 Facts About Girls" got 194 views vs 6 for the generic "7 facts about people". On IG it got 19 likes and 11 comments, and viewers asked for "part 4". So: hooks must name a specific relatable group or situation (girls, boys, introverts, 2 AM, your ex, your crush) and use a "Part 1/2" series where it fits. Viewers also asked for background music (now added).
 - **Full SEO on every upload (goal: viral).**
   - **YouTube title** (≤60 chars): the search keyword first, then curiosity, then 🧠 and #shorts. Example: "Why You Overthink at Night (Psychology) 🧠 #shorts".
   - **YouTube description:**
