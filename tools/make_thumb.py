@@ -1,4 +1,4 @@
-"""PsychoBytes thumbnail + cover from one full-res frame.
+"""PsychoBytes PORTRAIT thumbnail + cover (both 1080x1920) from one full-res frame.
 usage: python3 tools/make_thumb.py <frame.jpg> <out_dir> "LINE1|LINE2|LINE3" "badge text" [crop_x0,y0,x1,y1]
 LINE2 is gold, LINE3 orange. Needs fonts/Inter-Black.otf and assets/logo.png next to this script's repo root."""
 import sys, os
@@ -19,11 +19,6 @@ cv = src.copy(); d = ImageDraw.Draw(cv, 'RGBA'); d.rectangle([0, 1180, 1080, 192
 for i, s in enumerate(L): ot(d, (540, 1300 + i * 145), s, fit(s, 150 if i else 120, 980), cols[i % 3], 'mm')
 bw = fnt(44).getlength(badge) + 80; d.rounded_rectangle([540 - bw / 2, 1720, 540 + bw / 2, 1800], radius=40, fill=TEAL); d.text((540, 1760), badge, font=fnt(44), fill=INK, anchor='mm')
 lg = logo.resize((110, 110)); cv.paste(lg, (40, 40), lg); cv.save(os.path.join(out, 'cover.jpg'), quality=92)
-th = Image.new('RGB', (1280, 720), NAVY); th.paste(src.crop(crop).resize((720, 720)), (560, 0))
-g = Image.new('L', (300, 720)); gd = ImageDraw.Draw(g)
-for x in range(300): gd.line([(x, 0), (x, 720)], fill=int(255 * (1 - x / 300)))
-th.paste(Image.new('RGB', (300, 720), NAVY), (560, 0), g); d = ImageDraw.Draw(th)
-for i, s in enumerate(L): ot(d, (50, 110 + i * 130), s, fit(s, 112 if i else 96, 640), cols[i % 3])
-bw = fnt(46).getlength(badge) + 70; d.rounded_rectangle([50, 540, 50 + bw, 620], radius=40, fill=TEAL); d.text((50 + bw / 2, 580), badge, font=fnt(46), fill=INK, anchor='mm')
-lg = logo.resize((90, 90)); th.paste(lg, (1170, 20), lg); th.save(os.path.join(out, 'thumb.jpg'), quality=92)
-print('cover.jpg + thumb.jpg ->', out)
+# owner's rule (2026-12-07): thumbnails are PORTRAIT too, same design as the cover (under 2 MB for YouTube)
+cv.save(os.path.join(out, 'thumb.jpg'), quality=88)
+print('cover.jpg + thumb.jpg (portrait 1080x1920) ->', out)
