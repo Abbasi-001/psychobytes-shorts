@@ -21,6 +21,13 @@ The owner said the first Shorts look too similar and too plain. Every Short from
   - Blend it: use these 2D ink-outline characters inside lit 3D sets with a moving camera. That is the faceless-shorts **Tall Tale 3D** style; prefer it for story-like topics, and keep Deep Dive 3D for brain/body explainers.
   - Use warm, moody room lighting for the scene, with the brand accents (teal/orange/gold) on titles and graphics only.
   - Create an ORIGINAL recurring PsychoBytes mascot (own face shape detail, outfit and colour accent). Never copy the reference creator's characters or scenes.
+- **A thumbnail on EVERY Reel/Short (owner's rule, 2026-12-07).**
+  - Make two images: `$D/thumb.jpg` (1280x720, for YouTube; < 2 MB) and `$D/cover.jpg` (1080x1920).
+  - Design: the mascot with a big readable emotion; 2–4 huge words (keyword plus curiosity, e.g. "WHY 3AM?"), with one word in gold/orange and a thick outline; high contrast; brand logo small in a corner; no clutter.
+  - Keep the text inside the centre-safe area. Look at it at phone size before using it.
+  - Also make the FIRST frame of the video the cover design (0.3 s hold), because Instagram and Shorts feeds show it.
+  - After the YouTube upload, set the thumbnail with Zapier `youtube_update_video_thumbnail` (selected_api YouTubeV4CLIAPI), using the raw GitHub URL of thumb.jpg.
+  - If YouTube refuses (custom thumbnails need a phone-verified channel), note it in topics.md and in the evening recap under "Aap se chahiye: verify channel at youtube.com/verify".
 - **Vary the format.** Don't reuse the same layout as the previous Short; change the set, camera moves and graphic style each day.
 - **Edit like a professional video editor.**
   - Hook on screen and in the voice within the first second. Cut every 1.5–2.5 s.
