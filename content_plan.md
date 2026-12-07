@@ -4,7 +4,7 @@ Each daily run takes the FIRST day below whose box is not ticked, makes that Sho
 Keep every claim evidence-based: if a title promises "signs" or "facts", use only points supported by research you found today, say "research suggests" where evidence is modest, and drop any point you cannot source. "Manipulation" topics are about recognising and protecting yourself, never how to manipulate. No diagnosing people.
 
 - [x] DAY 1: 7 Psychological Facts About Human Behaviour — 2026-12-06, YouTube https://youtube.com/shorts/jWXrL9DNcV4, Instagram: posted manually by owner (Chrome offline, Zapier Instagram not connected)
-- [ ] DAY 2: Why Do We Overthink at Night? — MADE 2026-12-07, scheduled (publish.json status ready), posts tonight ~10 PM PKT
+- [x] DAY 2: Why Do We Overthink at Night? — posted 2026-12-07 · YouTube https://youtube.com/shorts/qi4hHNfyJMw · Instagram https://www.instagram.com/reel/DgptuAkhGs3/
 - [ ] DAY 3: Why Silence Makes People Uncomfortable
 - [ ] DAY 4: The Psychology of Quiet People
 - [ ] DAY 5: Why We Remember Embarrassing Moments

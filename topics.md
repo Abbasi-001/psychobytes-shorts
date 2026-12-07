@@ -5,3 +5,5 @@
 | 2026-12-06 | The Spotlight Effect (Gilovich 2000, Cornell T-shirt study) | named effect | https://youtube.com/shorts/K7iGJ70DFYY (uploaded PRIVATE as Zapier test) |
 | 2026-12-06 | The Doorway Effect (Radvansky 2011) | named effect | script only, not made |
 | 2026-12-06 | Day 1: 7 Psychology Facts About People You Get Wrong (liking gap, beautiful mess, gratitude, strangers, harsh-judgement, doorway, own name) | 7 facts | https://youtube.com/shorts/jWXrL9DNcV4 ; Instagram: posted manually by owner (2026-12-06) |
+
+- 2026-12-07 | Day 2: Why You Overthink at Night (Style v2) | YouTube https://youtube.com/shorts/qi4hHNfyJMw | Instagram https://www.instagram.com/reel/DgptuAkhGs3/ (+ story, playlist, channel comment, portrait thumbnail)
