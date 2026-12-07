@@ -3,7 +3,7 @@
 Each daily run takes the FIRST day below whose box is not ticked, makes that Short, then ticks it `[x]` with the date and links.
 Keep every claim evidence-based: if a title promises "signs" or "facts", use only points supported by research you found today, say "research suggests" where evidence is modest, and drop any point you cannot source. "Manipulation" topics are about recognising and protecting yourself, never how to manipulate. No diagnosing people.
 
-- [x] DAY 1: 7 Psychological Facts About Human Behaviour — 2026-12-06, YouTube https://youtube.com/shorts/jWXrL9DNcV4, Instagram: not posted yet (Chrome offline, Zapier Instagram not connected)
+- [x] DAY 1: 7 Psychological Facts About Human Behaviour — 2026-12-06, YouTube https://youtube.com/shorts/jWXrL9DNcV4, Instagram: posted manually by owner (Chrome offline, Zapier Instagram not connected)
 - [ ] DAY 2: Why Do We Overthink at Night?
 - [ ] DAY 3: Why Silence Makes People Uncomfortable
 - [ ] DAY 4: The Psychology of Quiet People
