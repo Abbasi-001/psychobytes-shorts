@@ -23,6 +23,13 @@ The owner said the first Shorts look too similar and too plain. Every Short from
   - Blend it: use these 2D ink-outline characters inside lit 3D sets with a moving camera. That is the faceless-shorts **Tall Tale 3D** style; prefer it for story-like topics, and keep Deep Dive 3D for brain/body explainers.
   - Use warm, moody room lighting for the scene, with the brand accents (teal/orange/gold) on titles and graphics only.
   - Create an ORIGINAL recurring PsychoBytes mascot (own face shape detail, outfit and colour accent). Never copy the reference creator's characters or scenes.
+- **Reference 2 (owner, 2026-12-07): instagram.com/reel/DfWuPg8p5Ho (alok.ai_, ~40K likes, 31K comments).** Adopt (partly):
+  - CAPTIONS = a dark rounded pill with a small white dot, white heavy words, and ONE key word per chunk in orange italic serif.
+    - Use `tools/psychobytes/captions.js`: copy it over the project's `src/core/captions.js`, and in `src/main.js` also `await document.fonts.load('italic 700 70px Caladea')`.
+    - Mark the highlighted word with `*` in each line's "caps" (e.g. `"but your | brain | just opened | *40 tabs."`). Every caps chunk of 2+ words should have one `*` word (a number, the emotion, the twist).
+  - A glossy, soft-lit, cinematic look: dark bokeh backgrounds, warm orange rim/accent light, shallow depth of field, a cute glowing mascot.
+  - Floating UI-style elements (pills, cards, counters, lock/star icons) with eased pop-ins, a 3D grid/floor with glowing orange lines for "tech/brain" scenes, and fast cuts every 1.5–2.5 s.
+  - Comment-bait CTA at the end (this reference got 31K comments from it). Use an honest version: "Comment PART 2 and I'll make it" or "Comment the number that hit you". Never promise links or freebies we don't give.
 - **A thumbnail on EVERY Reel/Short (owner's rule, 2026-12-07).**
   - Make `$D/thumb.jpg` and `$D/cover.jpg`, BOTH PORTRAIT 1080x1920 (owner rule 2026-12-07; thumb < 2 MB), with tools/make_thumb.py.
   - Design: the mascot with a big readable emotion; 2–4 huge words (keyword plus curiosity, e.g. "WHY 3AM?"), with one word in gold/orange and a thick outline; high contrast; brand logo small in a corner; no clutter.
