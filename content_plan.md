@@ -5,7 +5,7 @@ Keep every claim evidence-based: if a title promises "signs" or "facts", use onl
 
 - [x] DAY 1: 7 Psychological Facts About Human Behaviour — 2026-12-06, YouTube https://youtube.com/shorts/jWXrL9DNcV4, Instagram: posted manually by owner (Chrome offline, Zapier Instagram not connected)
 - [x] DAY 2: Why Do We Overthink at Night? — posted 2026-12-07 · YouTube https://youtube.com/shorts/qi4hHNfyJMw · Instagram https://www.instagram.com/reel/DgptuAkhGs3/
-- [ ] DAY 3: Why Silence Makes People Uncomfortable — MADE 2026-12-08, posts tonight ~10 PM PKT
+- [ ] DAY 3: Why Silence Makes People Uncomfortable — MADE 2026-12-08, posts 2026-12-09 ~10 PM PKT (moved: Apple Pay special posted 12-08)
 - [ ] DAY 4: The Psychology of Quiet People
 - [ ] DAY 5: Why We Remember Embarrassing Moments
 - [ ] DAY 6: Why Time Feels Faster As We Grow Older
