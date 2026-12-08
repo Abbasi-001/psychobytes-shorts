@@ -2,7 +2,7 @@
 
 Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_vxN0fg. English psychology-fact Shorts, not made for kids.
 
-## DAILY SCHEDULE (owner, 2026-12-07): MAKE task 12:37 PM PKT → video ready + preview sent to owner by 3 PM; POST task 9:52 PM PKT → publishes the ready Short to YouTube + Instagram with thumbnail/cover; recap 6:35 PM.
+## DAILY SCHEDULE (owner, 2026-12-07): MAKE task 12:37 PM PKT → video ready + preview sent to owner by 3 PM; POST task 8:41 PM PKT (owner 2026-12-08: all Reels post between 8 and 9 PM; post_after = that day 20:30 +05:00) → publishes the ready Short to YouTube + Instagram with thumbnail/cover; recap 6:35 PM.
 
 ## NOTE for Graph API calls via Zapier: always ask the output_hint for "the raw response body as text, id as a STRING" — numeric ids above 2^53 get rounded and break media_publish.
 
