@@ -6,6 +6,22 @@ Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_v
 
 ## NOTE for Graph API calls via Zapier: always ask the output_hint for "the raw response body as text, id as a STRING" — numeric ids above 2^53 get rounded and break media_publish.
 
+## STYLE v4 — HOUSE STYLE FROM 2026-12-08 (owner: "ainda sab reels isi image ko dekh kr"). Overrides v3 and v2 on character/set.
+- **CHARACTER = "Dr. Byte"**, the stickman psychologist (see the reference images in assets/):
+  - Tall Tale 3D engine Toon: `{ body: '#F7F7F5', pattern: 'labcoat', patCol: '#2B3A66', hat: 'hair', hairCol: '#22170F', neck: 'tie', neckCol: '#19D3C5', extra: ['glasses'] }`.
+  - Copy `tools/psychobytes/toon_labcoat.js` over the project's src/core/toon.js; it adds the 'labcoat' pattern and the 'hair' hat.
+- **THEME/SET = his psychology clinic.** Build it like `tools/psychobytes/clinic_set_example.js`:
+  - Sage walls, blue couch with cushions, lamp on a side table, plant, rug, bookshelf, diplomas; a desk or reception counter when needed.
+  - Bright, clean, warm light: hemisphere + key light, exposure ~1.2, bloom ≤0.08 (never a glowing or shiny head).
+  - Other scenes (street, home) are fine when the story needs them, but Dr. Byte keeps his coat.
+- **VOICE:** `am_michael` (US, calm explainer), speed 1.08, gap 0.2.
+- **PRONOUNCE BY MEANING (owner rule):** before voice.py, run every line through `Kokoro.tokenizer.phonemize(text,'en-us')` and check heteronyms and names. Respell in "text" (keep the normal spelling in "caps"):
+  - live (on air) → "lyve"; live (to be alive) → "live".
+  - read (past) → "red"; lead (metal) → "led"; close (near) → "cloce"; tear (cry) → "teer".
+  - Pakistani names: Faysal → "Faisal", Easypaisa → "Easy paisa", Meezan → "Mee zaan", Noor → "Nooer". Acronyms spaced: "U B L".
+- **CAPTIONS:** pill captions (tools/psychobytes/captions.js) with one orange-italic *word.
+- **MORE MOTION GRAPHICS** than any previous reel, in every shot: pop-in cards, counters, checklists, callouts, icons drawing on, waves, step cards, phone UI mockups. Keep them off the face.
+
 ## STYLE v3 — owner, 2026-12-08 (OVERRIDES the cartoon/Tall Tale parts of section 0)
 Reference 3: instagram.com/p/DfChUN4OhsW (howtohireai, ~36K likes). It is a clean, bright, realistic-toy 3D look in natural daylight, with real props, one-word captions and small labelled callouts.
 The owner said: the old character looks "shiny" (glowing white cut-out head), the Reels must look professional, add more motion graphics, and use a voice like the English AI-explainer reels.
