@@ -1,0 +1,85 @@
+{
+  "title": "Why Silence Makes People Uncomfortable",
+  "voice": "bm_george",
+  "speed": 1.18,
+  "lead": 0.25,
+  "outro": 1.0,
+  "gap": 0.12,
+  "music": "bounce",
+  "sources": [
+    "Koudenburg N, Postmes T, Gordijn EH (2011), Journal of Experimental Social Psychology, 'Disrupting the flow: How brief silences in group conversations affect social needs' (University of Groningen; a 4-second silence after a remark made people feel more anxious, more rejected and that they fitted in less)",
+    "Stivers T et al. (2009), PNAS 106(26), 'Universals and cultural variation in turn-taking in conversation' (10 languages; mean gap between turns about +208 ms; Japanese fastest at +7 ms, Danish slowest at +469 ms)",
+    "Wilson TD et al. (2014), Science, 'Just think: The challenges of the disengaged mind' (University of Virginia; 15 minutes alone with their thoughts: 12 of 18 men (67%) and 6 of 24 women (25%) gave themselves at least one electric shock)"
+  ],
+  "lines": [
+    {
+      "text": "Four seconds of silence.",
+      "caps": "*4 seconds | of silence."
+    },
+    {
+      "text": "That's all it takes for a conversation to feel awkward.",
+      "caps": "That's all | it takes | for a conversation | to feel *awkward."
+    },
+    {
+      "text": "When people talk, the gap between turns is about a fifth of a second.",
+      "caps": "When people talk, | the *gap | between turns | is about | a *fifth of a second."
+    },
+    {
+      "text": "Across ten languages, from Japanese to Danish.",
+      "caps": "Across | *10 languages, | from Japanese | to *Danish."
+    },
+    {
+      "text": "So your brain expects a reply almost instantly.",
+      "caps": "So your *brain | expects a reply | almost *instantly."
+    },
+    {
+      "text": "When it doesn't come, it reads the gap as a warning.",
+      "caps": "When it | doesn't come, | it reads | the gap | as a *warning."
+    },
+    {
+      "text": "Researchers in Groningen showed people a group conversation",
+      "caps": "Researchers | in *Groningen | showed people | a group | *conversation"
+    },
+    {
+      "text": "where one comment got four seconds of silence.",
+      "caps": "where one | *comment | got | *4 seconds | of silence."
+    },
+    {
+      "text": "People who imagined being her felt more anxious,",
+      "caps": "People | who imagined | being her | felt more | *anxious,"
+    },
+    {
+      "text": "more rejected, and like they fitted in less.",
+      "caps": "more *rejected, | and like they | *fitted in | less."
+    },
+    {
+      "text": "Honestly, I used to fill every pause with facts about my cat.",
+      "caps": "Honestly, | I used to | fill every *pause | with facts | about my *cat."
+    },
+    {
+      "text": "But it gets weirder.",
+      "caps": "But it gets | *weirder."
+    },
+    {
+      "text": "In another study, people sat alone with their thoughts for fifteen minutes,",
+      "caps": "In another *study, | people sat | *alone | with their thoughts | for *15 minutes,"
+    },
+    {
+      "text": "and lots of them chose to shock themselves instead.",
+      "caps": "and lots | of them | chose to | *shock | themselves | instead."
+    },
+    {
+      "text": "Sixty seven percent of men. Twenty five percent of women.",
+      "caps": "*67% | of *men. | *25% | of *women."
+    },
+    {
+      "text": "So it's not the silence. It's what your brain does with it.",
+      "caps": "So it's not | the *silence. | It's what | your *brain | does with it."
+    },
+    {
+      "text": "Comment PART two, and I'll show you how to handle it.",
+      "caps": "Comment | *PART 2, | and I'll | show you | how to *handle it.",
+      "gap": 0.3
+    }
+  ]
+}
