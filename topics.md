@@ -7,3 +7,5 @@
 | 2026-12-06 | Day 1: 7 Psychology Facts About People You Get Wrong (liking gap, beautiful mess, gratitude, strangers, harsh-judgement, doorway, own name) | 7 facts | https://youtube.com/shorts/jWXrL9DNcV4 ; Instagram: posted manually by owner (2026-12-06) |
 
 - 2026-12-07 | Day 2: Why You Overthink at Night (Style v2) | YouTube https://youtube.com/shorts/qi4hHNfyJMw | Instagram https://www.instagram.com/reel/DgptuAkhGs3/ (+ story, playlist, channel comment, portrait thumbnail)
+
+| 2026-12-08 | SPECIAL Apple Pay in Pakistan (v4 Dr. Byte) | https://youtu.be/wgBVjAJKLS8 | https://www.instagram.com/reel/Dgr8ZcMTxFc/ |
