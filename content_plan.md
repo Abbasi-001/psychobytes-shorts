@@ -36,3 +36,5 @@ Keep every claim evidence-based: if a title promises "signs" or "facts", use onl
 - [ ] DAY 29: 10 Psychological Facts That Will Blow Your Mind
 
 After DAY 29 is done, go back to choosing new topics yourself (PLAYBOOK step 2).
+
+> 2026-12-08: owner says this list can be skipped — topics now come from trends.md (viral on Instagram).
