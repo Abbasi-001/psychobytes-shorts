@@ -1,0 +1,32 @@
+{
+  "title": "Apple Pay Is Live in Pakistan: Which Banks Work?",
+  "voice": "bm_george",
+  "speed": 1.18,
+  "lead": 0.25,
+  "outro": 1.0,
+  "gap": 0.12,
+  "music": "bounce",
+  "sources": [
+    "Business Recorder, 8 Dec 2026, 'Apple Pay arrives in Pakistan' — Faysal Bank, Meezan Bank, Allied Bank, JazzCash and UBL among the first; easypaisa confirmed on Facebook; Pakistan not yet on Apple's official country list",
+    "ProPakistani, 8 Dec 2026, 'Apple Pay Officially Launches in Pakistan' — easypaisa: all Visa cards incl. classic, platinum, virtual; Allied Bank: Visa debit cards; Bank Alfalah: Apple Pay on its Internet Payment Gateway (merchant checkout)",
+    "PhotoNews Pakistan, 8 Dec 2026 — UBL: eligible Visa and Mastercard debit; Faysal: specific Mastercard debit, Noor and prepaid cards; JazzCash: physical and virtual Mastercard debit, PayPak not supported",
+    "Profit / Daily Pakistan / Insight Pakistan, 8 Dec 2026 — Meezan Bank customers report adding debit cards; HBL named in early reports but not confirmed"
+  ],
+  "lines": [
+    { "text": "Apple Pay is finally live in Pakistan.", "caps": "Apple Pay | is *finally | *live | in Pakistan." },
+    { "text": "Yes, you can pay with just your iPhone.", "caps": "Yes, you can | pay with | just your *iPhone." },
+    { "text": "But here's the catch. Not every card works yet.", "caps": "But here's | the *catch. | Not every | card *works yet." },
+    { "text": "So which banks support it right now?", "caps": "So which | *banks | support it | right *now?" },
+    { "text": "Faysal Bank. Debit, Noor and prepaid cards.", "caps": "*Faysal Bank. | Debit, Noor | and *prepaid cards." },
+    { "text": "U B L. Visa and Mastercard debit cards.", "caps": "*UBL. | Visa and | *Mastercard debit." },
+    { "text": "Allied Bank. Visa debit cards.", "caps": "*Allied Bank. | Visa *debit cards." },
+    { "text": "Easypaisa. All its Visa cards, even virtual ones.", "caps": "*Easypaisa. | All its | Visa cards, | even *virtual ones." },
+    { "text": "JazzCash. Mastercard debit, physical and virtual.", "caps": "*JazzCash. | Mastercard *debit, | physical and | *virtual." },
+    { "text": "And Meezan Bank users are adding debit cards too.", "caps": "And *Meezan Bank | users are | adding *debit | cards too." },
+    { "text": "H B L? Rumored, but not confirmed yet.", "caps": "*HBL? | *Rumored, | but not | confirmed yet." },
+    { "text": "And PayPak cards? Not supported, for now.", "caps": "And *PayPak cards? | *Not supported, | for now." },
+    { "text": "To set it up, open Wallet, tap plus, and scan your card.", "caps": "To set it up, | open *Wallet, | tap *plus, | and *scan | your card." },
+    { "text": "Then double click the side button, and just tap.", "caps": "Then *double click | the side | button, | and just *tap." },
+    { "text": "Which bank are you using? Comment below.", "caps": "Which *bank | are you using? | *Comment below.", "gap": 0.3 }
+  ]
+}
