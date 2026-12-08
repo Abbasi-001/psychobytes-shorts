@@ -6,6 +6,24 @@ Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_v
 
 ## NOTE for Graph API calls via Zapier: always ask the output_hint for "the raw response body as text, id as a STRING" — numeric ids above 2^53 get rounded and break media_publish.
 
+## STYLE v3 — owner, 2026-12-08 (OVERRIDES the cartoon/Tall Tale parts of section 0)
+Reference 3: instagram.com/p/DfChUN4OhsW (howtohireai, ~36K likes). It is a clean, bright, realistic-toy 3D look in natural daylight, with real props, one-word captions and small labelled callouts.
+The owner said: the old character looks "shiny" (glowing white cut-out head), the Reels must look professional, add more motion graphics, and use a voice like the English AI-explainer reels.
+- **ENGINE:** use the faceless-shorts **Deep Dive 3D** style (sculpted 3D people in warm sunlit sets). Reference build: shorts/2026-12-08-applepay-pakistan/ (shots.js).
+  - Mascot "Byte" is now a 3D human: `new Human({ shirt: '#2B3A66', pants: '#3A3F4A', shoes: '#F2F2F2', hair: '#1E1510', skin: '#C98E6B', iris: '#3A2618' })`.
+  - Keep bloom low (≤0.2). No glowing cut-outs.
+- **VOICE:** `am_michael` (US male, calm, steady explainer, like typical English AI reels) at speed 1.08, gap 0.2.
+  - Write how people talk: contractions, short sentences, commas for natural pauses, a question to open, "So," / "But here's the catch." / "And" transitions.
+  - Spell acronyms with spaces in "text" ("U B L") so they're read letter by letter.
+- **CAPTIONS:** Deep Dive captions (white heavy text, dark outline, ONE yellow word, 1–3 words, low on screen). They replace the pill captions.
+- **MOTION GRAPHICS (more than before, in every shot):**
+  - Pop-in cards and pills (dark glass, brand teal/orange/gold/green).
+  - Labelled callouts with leader lines to 3D objects.
+  - Animated checklists, counters, step cards, phone/UI mockups, and contactless/pulse waves.
+  - Keep them off the face (top y 200–700, or y 1100–1250).
+- **CAMERA:** always moving; frame the face plus props (no extreme close-ups that crop the head, no shots of only an arm or a wall). Check key frames before rendering.
+- Render: `SOFTWARE_GL=1 QS='&res=0.6&aa=0&shadow=1024' FPS=24`.
+
 ## 0. STYLE v2 — owner's standing instructions (2026-12-06). These override older look/voice rules below.
 The owner said the first Shorts look too similar and too plain. Every Short from now on must:
 - **Look 3D, not flat 2D.** Make it a professional 3D Reel, using the `anthropic-skills:faceless-shorts` skill, style **Deep Dive 3D** (three.js).
