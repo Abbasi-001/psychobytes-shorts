@@ -17,6 +17,7 @@ Target ≈ 330 views/day. Our only hit so far ("3 Facts About Girls", 251 views)
 7. **Title = exactly what people type** (YouTube autocomplete), ≤50 chars before #shorts.
 
 ## STYLE v4 — HOUSE STYLE FROM 2026-12-08 (owner: "ainda sab reels isi image ko dekh kr"). Overrides v3 and v2 on character/set.
+**FIRST apply the GROWTH PLAN section just above (hook in 1 s naming a group/"you" situation, 20-35 s, loop ending, YouTube = psychology only). It overrides older length rules.**
 - **CHARACTER = "Dr. Byte"**, the stickman psychologist (see the reference images in assets/):
   - Tall Tale 3D engine Toon: `{ body: '#F7F7F5', pattern: 'labcoat', patCol: '#2B3A66', hat: 'hair', hairCol: '#22170F', neck: 'tie', neckCol: '#19D3C5', extra: ['glasses'] }`.
   - Copy `tools/psychobytes/toon_labcoat.js` over the project's src/core/toon.js; it adds the 'labcoat' pattern and the 'hair' hat.
