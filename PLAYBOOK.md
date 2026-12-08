@@ -6,6 +6,16 @@ Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_v
 
 ## NOTE for Graph API calls via Zapier: always ask the output_hint for "the raw response body as text, id as a STRING" — numeric ids above 2^53 get rounded and break media_publish.
 
+## GROWTH PLAN — goal 10,000 YouTube views by 2027-01-08 (owner, 2026-12-08). Read BEFORE STYLE v4; applies to every Short.
+Target ≈ 330 views/day. Our only hit so far ("3 Facts About Girls", 251 views) shows YouTube pushes a Short only when viewers DON'T swipe in the first 1-2 s. So:
+1. **Hook = a group or a "you" situation, in the first 1 s, on screen AND in voice.** Girls/boys/quiet people/your crush/2 AM/your ex. No intro, no logo, no "today". First frame = cover (0.3 s) then straight into the hook line.
+2. **Length 20-35 s** (shorter = higher % watched). List Shorts max 3 facts unless the title says more.
+3. **Loop ending:** last line flows back into the first line so replays count.
+4. **Double down on winners:** any Short with 100+ YT views in 48 h gets a Part 2 inserted at the top of content_plan.md (the 7 PM recap does this). Title "Part 2" / "3 MORE…".
+5. **YouTube = psychology only.** News/off-niche topics (e.g. Apple Pay) go to Instagram only, never YouTube — they confuse the algorithm about who the channel is for.
+6. **Keep the look consistent now (STYLE v4, Dr. Byte).** No more big style changes for 3 weeks, so the algorithm and viewers learn the channel.
+7. **Title = exactly what people type** (YouTube autocomplete), ≤50 chars before #shorts.
+
 ## STYLE v4 — HOUSE STYLE FROM 2026-12-08 (owner: "ainda sab reels isi image ko dekh kr"). Overrides v3 and v2 on character/set.
 - **CHARACTER = "Dr. Byte"**, the stickman psychologist (see the reference images in assets/):
   - Tall Tale 3D engine Toon: `{ body: '#F7F7F5', pattern: 'labcoat', patCol: '#2B3A66', hat: 'hair', hairCol: '#22170F', neck: 'tie', neckCol: '#19D3C5', extra: ['glasses'] }`.
