@@ -4,6 +4,9 @@ Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_v
 
 ## DAILY SCHEDULE (owner 2026-12-08: moving to 2 Shorts/day, 1:41 PM + 8:41 PM PKT, once tools/task_prompts is applied) (owner, 2026-12-07): MAKE task 12:37 PM PKT → video ready + preview sent to owner by 3 PM; POST task 8:41 PM PKT (owner 2026-12-08: all Reels post between 8 and 9 PM; post_after = that day 20:30 +05:00) → publishes the ready Short to YouTube + Instagram with thumbnail/cover; recap 6:35 PM.
 
+## SHORTS THUMBNAIL RULE (owner, 2026-12-08)
+YouTube shows the uploaded custom thumbnail on search/channel pages, but the Shorts feed shows a frame from the video. So EVERY reel must ALSO open with the thumbnail look: the first ~0.7 s shows the same 2-3 line title (white/gold/orange on the navy bottom panel, like thumb.jpg) over the first shot, then it slides away as the hook starts. Still upload thumb.jpg to YouTube (youtube_update_video_thumbnail) and cover.jpg to Instagram every time.
+
 ## TOPIC RULE (owner, 2026-12-08)
 Topics now come from what is VIRAL on Instagram right now (psychology effects / explainer reels), not the 29-day list. Trend-scout task (3:07 PM, laptop browser, owner is at the laptop 3-4 PM) writes trends.md; next day MAKE (12:37 PM) picks the newest best uncovered trend; fallback = WebSearch for this week's viral psychology reels. Own script/visuals only, facts verified.
 
