@@ -1,0 +1,74 @@
+{
+ "title": "Why You Say What Then Answer Anyway",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.2,
+ "music": "bounce",
+ "sources": [
+  "Business Recorder, 8 Dec 2026, 'Apple Pay arrives in Pakistan' — Faysal Bank, Meezan Bank, Allied Bank, JazzCash and UBL among the first; easypaisa confirmed on Facebook; Pakistan not yet on Apple's official country list",
+  "ProPakistani, 8 Dec 2026, 'Apple Pay Officially Launches in Pakistan' — easypaisa: all Visa cards incl. classic, platinum, virtual; Allied Bank: Visa debit cards; Bank Alfalah: Apple Pay on its Internet Payment Gateway (merchant checkout)",
+  "PhotoNews Pakistan, 8 Dec 2026 — UBL: eligible Visa and Mastercard debit; Faysal: specific Mastercard debit, Noor and prepaid cards; JazzCash: physical and virtual Mastercard debit, PayPak not supported",
+  "Profit / Daily Pakistan / Insight Pakistan, 8 Dec 2026 — Meezan Bank customers report adding debit cards; HBL named in early reports but not confirmed"
+ ],
+ "lines": [
+  {
+   "text": "Ever said, what? And then answered before they even repeated it?",
+   "caps": "Ever said | *WHAT? | then *answered | before they | *repeated it?"
+  },
+  {
+   "text": "Yeah. Almost everyone does it.",
+   "caps": "Yeah. | Almost | *everyone | does it."
+  },
+  {
+   "text": "And no, it doesn't mean you're slow, or a secret genius.",
+   "caps": "And *no, | it doesn't mean | you're *slow, | or a secret | *genius."
+  },
+  {
+   "text": "Here's what's actually happening.",
+   "caps": "Here's what's | *actually | happening."
+  },
+  {
+   "text": "Your brain has a tiny audio recorder, called echoic memory.",
+   "caps": "Your brain has | a tiny audio | *recorder, | called *echoic | memory."
+  },
+  {
+   "text": "It holds every sound you hear for about three to four seconds.",
+   "caps": "It holds | every *sound | you hear | for about | *3 to 4 | seconds."
+  },
+  {
+   "text": "So when you're busy, scrolling or thinking, the words come in,",
+   "caps": "So when you're | *busy, | *scrolling | or thinking, | the words | come *in,"
+  },
+  {
+   "text": "but your attention is somewhere else.",
+   "caps": "but your | *attention | is somewhere | *else."
+  },
+  {
+   "text": "So your mouth says, what? On autopilot.",
+   "caps": "So your mouth | says *WHAT? | on *autopilot."
+  },
+  {
+   "text": "Meanwhile, your brain hits replay on that recording,",
+   "caps": "Meanwhile, | your brain | hits *replay | on that | recording,"
+  },
+  {
+   "text": "and suddenly, you understood it the whole time.",
+   "caps": "and *suddenly, | you *understood | it the | whole time."
+  },
+  {
+   "text": "Psychologist Ulric Nyser named it echoic memory, in nineteen sixty-seven.",
+   "caps": "Psychologist | Ulric *Neisser | named it | echoic memory, | in *1967."
+  },
+  {
+   "text": "So next time, just wait two seconds before you say, what?",
+   "caps": "So next time, | just *wait | *2 seconds | before you | say *WHAT?"
+  },
+  {
+   "text": "Do you do this? Comment, what, if you do.",
+   "caps": "Do *you | do this? | Comment | *WHAT | if you do.",
+   "gap": 0.3
+  }
+ ]
+}
