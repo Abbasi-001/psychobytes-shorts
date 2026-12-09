@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-09",
+ "taken_at": "2026-12-09T18:55+05:00",
+ "previous_snapshot": "stats/snapshot-2026-12-08.json",
+ "instagram": {
+  "account": {
+   "followers_count": 36,
+   "media_count": 4
+  },
+  "insights_note": "Media insights still refused: '(#10) Application does not have permission for this action' (Zapier IG connection lacks instagram_manage_insights). Views/reach/shares/saved/reposts unavailable; using like_count/comments_count.",
+  "reels": [
+   {
+    "id": "17949362199364756",
+    "permalink": "https://www.instagram.com/reel/Dgr8ZcMTxFc/",
+    "title": "Apple Pay in Pakistan",
+    "likes": 53,
+    "comments": 12
+   },
+   {
+    "id": "18128569798928214",
+    "permalink": "https://www.instagram.com/reel/DgptuAkhGs3/",
+    "title": "Why you overthink at night",
+    "likes": 13,
+    "comments": 4
+   },
+   {
+    "id": "18032518676861091",
+    "permalink": "https://www.instagram.com/reel/DgnLsXzMZxc/",
+    "title": "7 psychology facts about people",
+    "likes": 15,
+    "comments": 13
+   },
+   {
+    "id": "18016246097770405",
+    "permalink": "https://www.instagram.com/reel/Dgmz5bsB2dP/",
+    "title": "3 psychology facts about girls",
+    "likes": 26,
+    "comments": 14
+   }
+  ],
+  "totals": {
+   "likes": 107,
+   "comments": 43,
+   "views": null,
+   "shares": null,
+   "saved": null,
+   "reposts": null
+  }
+ },
+ "youtube": {
+  "channel": {
+   "subscriberCount": 7,
+   "viewCount": 305,
+   "videoCount": 4
+  },
+  "videos": [
+   {
+    "id": "8H_MNfkJ4jY",
+    "title": "3 Psychology Facts About Girls",
+    "views": 254,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "jWXrL9DNcV4",
+    "title": "People Like You More Than You Think (Day 1)",
+    "views": 15,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "wgBVjAJKLS8",
+    "title": "Apple Pay in Pakistan: Which Banks Work?",
+    "views": 21,
+    "likes": 1,
+    "comments": 1
+   },
+   {
+    "id": "qi4hHNfyJMw",
+    "title": "Why You Overthink at Night",
+    "views": 4,
+    "likes": 2,
+    "comments": 1
+   },
+   {
+    "id": "K7iGJ70DFYY",
+    "title": "Spotlight effect (PRIVATE test)",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  ],
+  "totals": {
+   "views": 294,
+   "likes": 10,
+   "comments": 2
+  },
+  "analytics": {
+   "range": "2026-12-01..2026-12-09",
+   "note": "Data lags ~2-3 days; only 2 videos have rows so far.",
+   "rows": [
+    {
+     "video": "8H_MNfkJ4jY",
+     "views": 199,
+     "likes": 4,
+     "shares": 0,
+     "comments": 0,
+     "subscribersGained": 2
+    },
+    {
+     "video": "jWXrL9DNcV4",
+     "views": 7,
+     "likes": 1,
+     "shares": 2,
+     "comments": 0,
+     "subscribersGained": 0
+    }
+   ],
+   "shares_total": 2
+  }
+ },
+ "combined": {
+  "views_known": 294,
+  "likes": 117,
+  "followers_ig": 36,
+  "subscribers_yt": 7,
+  "shares_known": 2
+ },
+ "deltas_vs_2026-12-08": {
+  "yt_views": 26,
+  "yt_channel_views": 53,
+  "ig_likes": 46,
+  "yt_likes": 4,
+  "likes_total": 50,
+  "ig_comments": 18,
+  "ig_followers": 4,
+  "yt_subscribers": 2,
+  "shares": "+2 (YT analytics, first data)",
+  "reposts": "n/a",
+  "saves": "n/a"
+ }
+}
