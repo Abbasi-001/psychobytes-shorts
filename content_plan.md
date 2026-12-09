@@ -5,7 +5,7 @@ Keep every claim evidence-based: if a title promises "signs" or "facts", use onl
 
 - [x] DAY 1: 7 Psychological Facts About Human Behaviour — 2026-12-06, YouTube https://youtube.com/shorts/jWXrL9DNcV4, Instagram: posted manually by owner (Chrome offline, Zapier Instagram not connected)
 - [x] DAY 2: Why Do We Overthink at Night? — posted 2026-12-07 · YouTube https://youtube.com/shorts/qi4hHNfyJMw · Instagram https://www.instagram.com/reel/DgptuAkhGs3/
-- [ ] DAY 3: Why Silence Makes People Uncomfortable — MADE 2026-12-08, posts 2026-12-09 ~10 PM PKT (moved: Apple Pay special posted 12-08)
+- [x] DAY 3: Why Silence Makes People Uncomfortable — MADE 2026-12-08, posts 2026-12-09 ~10 PM PKT (moved: Apple Pay special posted 12-08)
 - [ ] DAY 3B (GROWTH, added 2026-12-08): Psychology Facts About Girls — PART 2 (3 NEW facts, not the ones in Part 1; viewers commented "waiting for p4"; Part 1 = 251 YT views, 25x our other Shorts). Hook: "Part 2, because you asked 👀". Title like "3 MORE Psychology Facts About Girls 🧠 #shorts".
 - [ ] DAY 3C (GROWTH, added 2026-12-08): Psychology Facts About Boys (3 facts, research-backed, "on average" wording, no stereotypes as rules). Title like "3 Psychology Facts About Boys 🧠 #shorts".
 - [ ] DAY 4: The Psychology of Quiet People
