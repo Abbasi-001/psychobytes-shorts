@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "run": "6 PM PKT community replies",
+  "summary": {
+    "instagram_replied": 1,
+    "youtube_replied": 0,
+    "skipped_spam": 0,
+    "note": "IG: 1 open comment (eman_abbaxi.07 on overthink reel) replied; all other top-level comments across 4 reels already answered. YT: only the channel's own 2 prompts (Apple Pay, 2 AM thoughts), no viewer comments."
+  },
+  "entries": [
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/DgptuAkhGs3/ (Why you overthink at night)",
+      "username": "eman_abbaxi.07",
+      "comment": "💝",
+      "reply": "Aww thank you 💝 Raat ko overthinking aapko bhi hoti hai? 5-minute wala fix try kiya? 🧠",
+      "reply_id": "18141764467648250"
+    }
+  ],
+  "already_answered": {
+    "instagram": [
+      "Apple Pay reel (Dgr8ZcMTxFc): armuganjutt 👏, ch.feroze000 ❤️, a_hmadd1234 Geooooo🔥, eman_abbaxi.07 💝, spiderman_tune_churaya_mera Jazzcash not working",
+      "Overthink reel (DgptuAkhGs3): abdullahjanjua64 Alright bro🥀",
+      "7 facts reel (DgnLsXzMZxc): eman_abbaxi.07, x.r4mann, v4mp1re._.143 x2, armuganjutt, whoskhurram",
+      "3 facts girls reel (Dgmz5bsB2dP): eman_abbaxi.07, its_qousain.0 x2, whoskhurram, x.r4mann, armuganjutt"
+    ],
+    "youtube": [
+      "Only channel-owned prompts on wgBVjAJKLS8 and qi4hHNfyJMw — no viewer comments"
+    ]
+  }
+}
