@@ -1,5 +1,15 @@
 # Trends (newest first)
 
+## 2026-12-09 (Instagram, owner's laptop Chrome — search "psychology facts", top explainer reels by likes)
+1. **Why you walk fast & get annoyed by slow walkers** — @yourmindexplaineddaily ~933K likes. Best pick for 10 Dec.
+2. **Liars don't look away — what actually gives them away** — @mindinsurvival ~696K likes (myth-bust angle: eye contact is NOT a reliable lie sign).
+3. **Psychology of men who never chase** — @psykeeu ~602K likes (relationship psychology).
+4. **Pigeon pressed the lever 4,656 times — "maybe" hooks harder than "yes"** (variable reward / why we keep checking the phone) — @mind_e_xposed ~374K likes.
+5. **Why a man goes quiet when stressed** — @yamiuaeen ~262K likes.
+6. Overthinker joke — ~198K · Déjà vu explained — ~148K · Decoy effect (popcorn prices) — ~59K · Fake scenarios in your head — ~32K.
+Best pick for next new reel: #1, then #4, #2.
+Style notes (do it our own way): hook = "Why do you…?" question in first second; relatable everyday moment; simple stick/cartoon characters; one surprising study number (e.g. 4,656 presses); numbered series (#28) builds habit; CTA "Comment X and I'll make part 2".
+
 ## 2026-12-09 (Instagram popular/tag pages via laptop browser pane — logged-out view, hit login wall after ~4 pages; did NOT sign in)
 Seen: #psychologyfacts (8.9M reels), #psychology (80M), #psychologytricks (126K). Recent reels (newest IDs) + views:
 psykeeu "Psychology of men who never chase" 13.2M · theianchristie "social psychology hacks to design your charisma" 3.4M · aurumlibrary "how to respond to an apology" 3.6M · mind_cortex "psychology facts about sleep" 1.3M (very new) · thedarkcortex "limited choices = you think you decided freely" 1M · thesimplewhy "why you feel judged all the time" 738K (= spotlight effect, already made). Evergreen giants still in the grid: numbered "facts you didn't notice about yourself" lists 12-22M, "dark psychology" lists 15-45M.
