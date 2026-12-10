@@ -11,3 +11,5 @@
 | 2026-12-08 | SPECIAL Apple Pay in Pakistan (v4 Dr. Byte) | https://youtu.be/wgBVjAJKLS8 | https://www.instagram.com/reel/Dgr8ZcMTxFc/ |
 
 | 2026-12-09 | TREND Why You Say What Then Answer (echoic memory) | https://youtube.com/shorts/vsScjix1QzQ | https://www.instagram.com/reel/Dgu7QVlBmXn/ (+ story; Facebook skipped, not connected) |
+
+| 2026-12-10 | TREND Why Slow Walkers Make You So Angry (sidewalk rage; STYLE v4) | ready, posts 20:30 PKT | shorts/2026-12-10-slow-walkers-sidewalk-rage |

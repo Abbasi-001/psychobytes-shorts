@@ -1,0 +1,69 @@
+{
+ "title": "Why Slow Walkers Make You So Angry",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.2,
+ "music": "bounce",
+ "sources": [
+  "Pandika, M. (2019), Men's Health, reprinted by Univ. of Michigan Psychology: 'Here's Why Slow Walkers Make Some People So Mad' — sidewalk rage = pedestrian version of road rage; Leon James (Univ. of Hawaii) on social space and violated paths; Stephanie Preston (U-Michigan): anger creates laser-like focus, slow walkers seen as barriers to a goal",
+  "NPR Health Shots, 15 Feb 2011, 'Impatience leads to rage on sidewalks too' — 15-question Pedestrian Aggressiveness Syndrome Scale adapted from Leon James",
+  "Foreign Policy, 2 May 2007, 'What's the world's most energetic city?' — Wiseman / British Council 32-city walking study: Singapore 10.55 s over 60 feet, New York ~12 s"
+ ],
+ "lines": [
+  {
+   "text": "Slow walkers in front of you make you furious?",
+   "caps": "*Slow walkers | in front of you | make you *furious?"
+  },
+  {
+   "text": "Psychologists call it sidewalk rage.",
+   "caps": "Psychologists | call it | sidewalk *rage."
+  },
+  {
+   "text": "One researcher even built a scale to measure it.",
+   "caps": "One *researcher | even built | a *scale | to measure it."
+  },
+  {
+   "text": "So why does it happen?",
+   "caps": "So *why | does it happen?"
+  },
+  {
+   "text": "Your brain treats a footpath like a road, with unwritten rules.",
+   "caps": "Your brain | treats a *footpath | like a *road, | with unwritten *rules."
+  },
+  {
+   "text": "Someone stops dead, and they break those rules.",
+   "caps": "Someone *stops dead, | and they | *break | those rules."
+  },
+  {
+   "text": "And when you're in a hurry, anger narrows your focus,",
+   "caps": "And when | you're in a *hurry, | anger *narrows | your focus,"
+  },
+  {
+   "text": "so that person just becomes a barrier.",
+   "caps": "so that person | just becomes | a *barrier."
+  },
+  {
+   "text": "Speed is cultural too.",
+   "caps": "Speed is | *cultural too."
+  },
+  {
+   "text": "In a thirty two city study, Singapore walked sixty feet in ten and a half seconds.",
+   "caps": "In a *thirty two | city study, | *Singapore walked | sixty feet | in *ten and a half | seconds."
+  },
+  {
+   "text": "New Yorkers took twelve.",
+   "caps": "*New Yorkers | took *twelve."
+  },
+  {
+   "text": "Next time someone blocks you, ask, are they slow, or am I just late?",
+   "caps": "Next time | someone *blocks you, | ask, are they *slow, | or am I | just *late?"
+  },
+  {
+   "text": "Comment fast or slow, and I'll make part two.",
+   "caps": "*Comment | fast or slow, | and I'll make | *part two.",
+   "gap": 0.3
+  }
+ ]
+}
