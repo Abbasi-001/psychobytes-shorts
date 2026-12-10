@@ -218,7 +218,7 @@ export function buildShots(E) {
   { const ws = Wd('singapore', 9), wt = Wd('ten', 9), we = Wd('seconds', 9), wsf = Wd('sixty', 9);
     mk(9, 'S10', 'Singapore 60 ft track with runner + stopwatch counting to 10.55 s', (t) => { byte.set({ mood: 'smug', look: [0.3, 0], blink: blink(t), armR: [90, -20], talk: talk(t) * 0.7 }); ham.set({ mood: 'neutral', blink: blink(t, 1) }); },
       (t, lt) => { pop(t, L(9) + 0.1, 540, 190, 0, () => chip(0, 0, '2007 · University of Hertfordshire / British Council', B.card, B.gold, 24), 0);
-        if (t > ws - 0.1) track(250, 'SINGAPORE', B.teal, t, wsf, 10.55, we - wsf + 0.1);
+        if (t > ws - 0.1) track(250, 'SINGAPORE', B.teal, t, ws + 0.1, 10.55, Wd('half', 9) - ws + 0.15);
         pop(t, wsf, 280, 560, 0, () => chip(0, 0, '60 feet', B.gold, B.ink, 40), 0.05); pop(t, we, 790, 560, 0.1, () => chip(0, 0, 'fastest of 32 cities', B.green, B.ink, 34), 0.05); sparks(540, 330, we, t, 16, [B.teal, B.green, B.gold]); },
       [[ws, 'ding', 0.5], [we, 'ding', 0.8]]); }
 
