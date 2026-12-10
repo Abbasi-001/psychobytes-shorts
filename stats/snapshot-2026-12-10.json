@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-10",
+ "taken_at": "2026-12-10T18:55+05:00",
+ "previous_snapshot": "stats/snapshot-2026-12-09.json",
+ "instagram": {
+  "account": {
+   "followers_count": 36,
+   "media_count": 5
+  },
+  "insights_note": "Media insights still refused: '(#10) Application does not have permission for this action' (Zapier IG connection lacks instagram_manage_insights). Views/reach/shares/saved/reposts unavailable; using like_count/comments_count.",
+  "reels": [
+   {
+    "id": "18112298516308242",
+    "permalink": "https://www.instagram.com/reel/Dgu7QVlBmXn/",
+    "title": "Why you say What? then answer (echoic memory)",
+    "posted": "2026-12-09T15:42:49Z",
+    "likes": 7,
+    "comments": 0
+   },
+   {
+    "id": "17949362199364756",
+    "permalink": "https://www.instagram.com/reel/Dgr8ZcMTxFc/",
+    "title": "Apple Pay in Pakistan",
+    "likes": 54,
+    "comments": 12
+   },
+   {
+    "id": "18128569798928214",
+    "permalink": "https://www.instagram.com/reel/DgptuAkhGs3/",
+    "title": "Why you overthink at night",
+    "likes": 14,
+    "comments": 4
+   },
+   {
+    "id": "18032518676861091",
+    "permalink": "https://www.instagram.com/reel/DgnLsXzMZxc/",
+    "title": "7 psychology facts about people",
+    "likes": 16,
+    "comments": 13
+   },
+   {
+    "id": "18016246097770405",
+    "permalink": "https://www.instagram.com/reel/Dgmz5bsB2dP/",
+    "title": "3 psychology facts about girls",
+    "likes": 26,
+    "comments": 14
+   }
+  ],
+  "totals": {
+   "likes": 117,
+   "comments": 43,
+   "views": null,
+   "shares": null,
+   "saved": null,
+   "reposts": null
+  }
+ },
+ "youtube": {
+  "channel": {
+   "subscriberCount": 7,
+   "viewCount": 310,
+   "videoCount": 5
+  },
+  "videos": [
+   {
+    "id": "vsScjix1QzQ",
+    "title": "Why You Say “What?” Then Answer Anyway",
+    "views": 0,
+    "likes": 0,
+    "comments": 1
+   },
+   {
+    "id": "wgBVjAJKLS8",
+    "title": "Apple Pay in Pakistan: Which Banks Work?",
+    "views": 25,
+    "likes": 1,
+    "comments": 1
+   },
+   {
+    "id": "qi4hHNfyJMw",
+    "title": "Why You Overthink at Night",
+    "views": 4,
+    "likes": 2,
+    "comments": 1
+   },
+   {
+    "id": "jWXrL9DNcV4",
+    "title": "People Like You More Than You Think (Day 1)",
+    "views": 15,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "8H_MNfkJ4jY",
+    "title": "3 Psychology Facts About Girls",
+    "views": 254,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "K7iGJ70DFYY",
+    "title": "Nobody Noticed (Science Proves It) [was 'Spotlight effect (PRIVATE test)' on 12-09 - title changed, owner to check]",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  ],
+  "totals": {
+   "views": 298,
+   "likes": 10,
+   "comments": 3,
+   "note": "comments = channel's own 3 prompts only; no viewer comments"
+  },
+  "analytics": {
+   "range": "2026-12-01..2026-12-10",
+   "note": "Analytics lags ~2-3 days; 3 videos have rows. averageViewPercentage not pulled this run.",
+   "rows": [
+    {
+     "video": "8H_MNfkJ4jY",
+     "views": 250,
+     "likes": 4,
+     "shares": 0,
+     "comments": 0,
+     "subscribersGained": 2
+    },
+    {
+     "video": "jWXrL9DNcV4",
+     "views": 10,
+     "likes": 1,
+     "shares": 2,
+     "comments": 0,
+     "subscribersGained": 1
+    },
+    {
+     "video": "qi4hHNfyJMw",
+     "views": 3,
+     "likes": 1,
+     "shares": 0,
+     "comments": 1,
+     "subscribersGained": 0
+    }
+   ],
+   "shares_total": 2,
+   "subscribers_gained_total": 3
+  }
+ },
+ "combined": {
+  "views_known": 310,
+  "views_note": "YT channel total (IG views unavailable)",
+  "likes": 127,
+  "followers_ig": 36,
+  "subscribers_yt": 7,
+  "shares_known": 2
+ },
+ "deltas_vs_2026-12-09": {
+  "yt_channel_views": 5,
+  "yt_video_sum_views": 4,
+  "ig_likes": 10,
+  "yt_likes": 0,
+  "likes_total": 10,
+  "ig_comments": 0,
+  "yt_comments_viewer": 0,
+  "ig_followers": 0,
+  "yt_subscribers": 0,
+  "shares": "+0 (YT analytics total 2)",
+  "reposts": "n/a",
+  "saves": "n/a"
+ },
+ "safety_net_7pm": "Re-checked IG (4 reels with comments + new reel 18112298516308242) and YT threads: every viewer top-level comment already has our reply; follow-ups inside answered threads not replied again. Nothing to post."
+}

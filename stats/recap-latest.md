@@ -1,23 +1,27 @@
-# PsychoBytes recap — 9 Dec 2026, 7 PM
+# PsychoBytes recap — 10 Dec 2026, 7 PM
 
 📊 **Aaj ke total**
-- Views: **294** YouTube (+26 kal se). Instagram views abhi nahi milte (permission nahi).
-- Likes: **117** (IG 107 + YT 10) → **+50** kal se 🔥
-- Shares: 2 (YouTube, pehli dafa data aaya) · Reposts/Saves: IG nahi deta
-- Followers: IG **36** (+4) · YT subscribers **7** (+2)
+- Views: **310** YouTube channel (+5 kal se). Instagram views abhi bhi nahi milte (permission nahi).
+- Likes: **127** (IG 117 + YT 10) → **+10** kal se
+- Shares: 2 (YouTube Analytics, kal jitne) · Reposts/Saves: IG nahi deta
+- Followers: IG **36** (+0) · YT subscribers **7** (+0)
 
-🏆 **Best reel aaj:** Apple Pay in Pakistan — IG **53 likes** (kal 17 → +36), 12 comments, YT 21 views
+🎯 **Goal (8 Jan 2027):** YT subs 7/1000 · IG followers 36/1000 · views 310/10,000 (YT only) — roz ~34 subs, ~33 followers, ~334 views chahiye (29 din bache)
+
+🏆 **Best reel aaj:** Apple Pay in Pakistan — IG **54 likes** (+1), 12 comments · YT 25 views (+4)
 
 💬 **Comments**
-- @eman_abbaxi.07: 💝 (Overthink reel) → hamara reply: "Aww thank you 💝 Raat ko overthinking aapko bhi hoti hai? 5-minute wala fix try kiya? 🧠"
-- Follow-ups aaye (pehle se reply wale threads mein): @ch.feroze000 "kr liya try", @eman_abbaxi.07 "krlya" aur "1", @its_qousain.0 "slow down brooo cops ahead😭"
-- Replied: IG 1 / YT 0 · 7 PM check: koi comment baaki nahi ✅
-- YouTube par abhi koi viewer comment nahi. Kuch skip nahi kiya.
+- Naye comments: **0** (IG aur YT dono)
+- 7 PM safety-net check: IG par har viewer comment ka reply hai ✅ · Aaj naya reply: IG 0 / YT 0
+- YT par sirf channel ke apne 3 prompts hain — skip kiye.
+- Ek comment ka text deleted hai (@its_qousain.0) — uska reply pehle se hai.
+- Thread ke andar follow-ups (kr liya try, krlya, 1, cops ahead) ka dobara reply nahi kiya.
 
-🎬 **Aage**
-- Aaj raat 8-9 baje: **Why You Say "What?" Then Answer Anyway** (echoic memory, viral trend)
-- Kal 10 Dec: naya trend reel — **Why you walk fast & get annoyed by slow walkers** (backup ready: Why Silence Feels So Awkward)
+🎬 **Aaj raat 8:41 PM (8-9 baje):** Why Slow Walkers Make You So Angry (sidewalk rage) — ready hai.
+🎬 **Kal ka plan:** 3 Psychology Facts About Girls — **PART 2** (comments mein "Part 2 aa raha hai" promise kiya tha). Backup: "Liars don't look away" (trends #2).
 
-💡 **Idea (numbers se):** Apple Pay reel ne 1 din mein +36 likes liye, baqi teeno reels ne sirf +3/+4. Is mein ek seedha sawaal tha ("Which bank are YOU using?"). Har reel ke end par aisa simple choice sawaal rakhein (A ya B?) aur desi/Pakistan angle — comments aur likes dono barhte hain.
+💡 **Idea (numbers se):** "Facts About Girls" Part 1 ne 254 YT views liye, baaki Shorts 0–25. Part 2 series se yahi audience wapas laana aasaan hoga. PLAYBOOK section 0 mein note add kiya.
 
-⚠️ **Aap se chahiye:** kuch zaroori nahi. (Optional: Zapier mein Instagram dobara connect karein aur "insights" permission allow karein, taake IG views/shares/saves bhi dikh sakein.)
+⚠️ **Aap se chahiye:**
+- Private test video K7iGJ70DFYY ka title "Spotlight effect (PRIVATE test)" se badal kar "Nobody Noticed (Science Proves It)" ho gaya hai. Agar aap ne nahi badla to YouTube Studio mein check karein.
+- Optional: Zapier mein Instagram dobara connect karein aur "insights" permission allow karein, taake IG views/shares/saves bhi dikhen.
