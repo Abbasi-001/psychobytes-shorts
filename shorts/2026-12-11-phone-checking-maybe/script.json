@@ -1,0 +1,65 @@
+{
+ "title": "Why You Keep Checking Your Phone",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.2,
+ "music": "bounce",
+ "sources": [
+  "Ferster & Skinner (1957) Schedules of Reinforcement; Simply Psychology 'Schedules of Reinforcement': variable-ratio = reinforcement after a random number of responses, 'fastest, steadiest responding of all', most resistant to extinction; slot machine (variable ratio) far harder to walk away from than a vending machine (continuous reinforcement)",
+  "Fiorillo, Tobler & Schultz (2003) 'Discrete coding of reward probability and uncertainty by dopamine neurons', Science 299(5614):1898-1902, doi 10.1126/science.1077349 (monkeys; a gradual ramp of dopamine activity before the possible reward covaried with uncertainty, maximal at P = 0.5)",
+  "Wilcockson, Ellis & Shaw (2018) Cyberpsychology, Behavior, and Social Networking, doi 10.1089/cyber.2017.0652, Lancaster University news 23 May 2018 'Why we fail to understand our smartphone use': 13 days of app-logged data, quick checks (<15 s) described as habitual and unconscious"
+ ],
+ "lines": [
+  {
+   "text": "Why do you keep checking your phone when there's nothing there?",
+   "caps": "Why do you | keep *checking | your *phone | when there's | *nothing there?"
+  },
+  {
+   "text": "It's not weak willpower. It's a slot machine rule.",
+   "caps": "It's not | weak *willpower. | It's a | *slot machine | rule."
+  },
+  {
+   "text": "In the fifties, psychologist B F Skinner fed pigeons for pecking a key.",
+   "caps": "In the *fifties, | B. F. *Skinner | fed *pigeons | for pecking | a key."
+  },
+  {
+   "text": "Food every time? They quit fast when it stopped.",
+   "caps": "Food *every time? | They *quit fast | when it stopped."
+  },
+  {
+   "text": "But when it came at random,",
+   "caps": "But when | it came | at *random,"
+  },
+  {
+   "text": "they pecked the fastest, and kept going the longest.",
+   "caps": "they pecked | the *fastest, | and kept going | the *longest."
+  },
+  {
+   "text": "In monkeys, dopamine ramped up most at a fifty fifty maybe.",
+   "caps": "In *monkeys, | dopamine | ramped up *most | at a | *fifty fifty | maybe."
+  },
+  {
+   "text": "Your phone is that maybe.",
+   "caps": "Your phone | is that | *maybe."
+  },
+  {
+   "text": "Sometimes it's a message. Usually, it's nothing.",
+   "caps": "Sometimes | it's a *message. | Usually, | it's *nothing."
+  },
+  {
+   "text": "Researchers call quick checks habitual, and often unconscious.",
+   "caps": "*Researchers | call quick checks | *habitual, | and often | *unconscious."
+  },
+  {
+   "text": "So ask, am I waiting for something, or just for the maybe?",
+   "caps": "So ask, | am I *waiting | for something, | or just for | the *maybe?"
+  },
+  {
+   "text": "Comment checked if you just did it, and I'll make part two.",
+   "caps": "*Comment | checked | if you just did it, | and I'll make | *part two.",
+   "gap": 0.3
+  }
+ ]
+}

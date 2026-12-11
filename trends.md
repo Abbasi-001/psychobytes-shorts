@@ -1,3 +1,6 @@
+## 2026-12-11 note
+No 11 Dec section existed at 12:37 PM. Made from trends.md 2026-12-09 #4/#5 (variable reward / can't stop scrolling). Next uncovered picks: #2 liars & eye contact myth, pratfall effect, choice blindness, hypnic jerk.
+
 ## 2026-12-10 note
 Made from trends.md 2026-12-09 #1 (slow walkers / sidewalk rage). No 10 Dec section existed at 12:37 PM.
 

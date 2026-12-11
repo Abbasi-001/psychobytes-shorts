@@ -15,3 +15,5 @@
 
 
 | 2026-12-10 | TREND Why Slow Walkers Make You So Angry (sidewalk rage) | https://youtube.com/shorts/RJfhVsKZgJA | https://www.instagram.com/reel/DgxgIwOStsF/ (+ story; Facebook skipped, not connected) |
+
+| 2026-12-11 | TREND Why You Keep Checking Your Phone (variable reward: Skinner pigeons + Schultz dopamine) | made, status ready, posts 8:41 PM | (links added after posting) |
