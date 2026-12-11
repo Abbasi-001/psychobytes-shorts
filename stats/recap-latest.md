@@ -1,27 +1,26 @@
-# PsychoBytes recap — 10 Dec 2026, 7 PM
+# PsychoBytes recap — 11 Dec 2026, 7 PM
 
 📊 **Aaj ke total**
-- Views: **310** YouTube channel (+5 kal se). Instagram views abhi bhi nahi milte (permission nahi).
-- Likes: **127** (IG 117 + YT 10) → **+10** kal se
-- Shares: 2 (YouTube Analytics, kal jitne) · Reposts/Saves: IG nahi deta
-- Followers: IG **36** (+0) · YT subscribers **7** (+0)
+- Views: **312** YouTube channel (+2 kal se). Instagram views abhi bhi nahi milte (permission nahi).
+- Likes: **139** (IG 128 +11, YT 11 +1) → **+12** kal se
+- Shares: **3** (YouTube Analytics, +1) · Reposts/Saves: IG nahi deta
+- Followers: IG **35** (-1, kal 36 tha) · YT subscribers **7** (+0)
 
-🎯 **Goal (8 Jan 2027):** YT subs 7/1000 · IG followers 36/1000 · views 310/10,000 (YT only) — roz ~34 subs, ~33 followers, ~334 views chahiye (29 din bache)
+🎯 **Goal (8 Jan 2027):** YT views 312/10,000 · YT subs 7/1000 · IG followers 35/1000
 
-🏆 **Best reel aaj:** Apple Pay in Pakistan — IG **54 likes** (+1), 12 comments · YT 25 views (+4)
+🏆 **Best reel aaj:** Apple Pay in Pakistan — IG **54 likes**, 15 comments · YT 25 views
 
 💬 **Comments**
-- Naye comments: **0** (IG aur YT dono)
-- 7 PM safety-net check: IG par har viewer comment ka reply hai ✅ · Aaj naya reply: IG 0 / YT 0
-- YT par sirf channel ke apne 3 prompts hain — skip kiye.
-- Ek comment ka text deleted hai (@its_qousain.0) — uska reply pehle se hai.
-- Thread ke andar follow-ups (kr liya try, krlya, 1, cops ahead) ka dobara reply nahi kiya.
+- Naye IG comments: ~5 (IG total 48). Sab ka reply ho chuka hai.
+- 7 PM safety net: 1 naya follow-up reply kiya → @ch.feroze000: "Hn chl gya ABL" → hamara reply: "Zabardast Feroze bhai! ABL par bhi chal gaya, shukriya batane ka 😄"
+- 6 PM run ke 4 IG replies bhi log mein hain. YT par 0 viewer comments (sirf channel ke apne 4 prompts).
+- Skipped: ek comment ka text deleted hai (@its_qousain.0), is liye reply nahi kiya.
 
-🎬 **Aaj raat 8:41 PM (8-9 baje):** Why Slow Walkers Make You So Angry (sidewalk rage) — ready hai.
-🎬 **Kal ka plan:** 3 Psychology Facts About Girls — **PART 2** (comments mein "Part 2 aa raha hai" promise kiya tha). Backup: "Liars don't look away" (trends #2).
+🎬 **Aaj raat 8:41 PM (8-9 baje):** Why You Keep Checking Your Phone (variable reward) — ready hai.
+🎬 **Kal ka topic:** 3 Psychology Facts About Girls — PART 2 (comments mein promise kiya tha). Backup: "Liars don't look away".
 
-💡 **Idea (numbers se):** "Facts About Girls" Part 1 ne 254 YT views liye, baaki Shorts 0–25. Part 2 series se yahi audience wapas laana aasaan hoga. PLAYBOOK section 0 mein note add kiya.
+💡 **Idea (numbers se):** Pakistan ke practical topics bahut aage hain. Apple Pay reel 54 likes / 15 comments, jabke echoic-memory fact reel 8 likes / 0 comments. Agle 2-3 picks mein ek "kaun sa bank/app, kaise karein" wala utility topic rakhein. PLAYBOOK section 0 mein note add kiya.
 
 ⚠️ **Aap se chahiye:**
-- Private test video K7iGJ70DFYY ka title "Spotlight effect (PRIVATE test)" se badal kar "Nobody Noticed (Science Proves It)" ho gaya hai. Agar aap ne nahi badla to YouTube Studio mein check karein.
-- Optional: Zapier mein Instagram dobara connect karein aur "insights" permission allow karein, taake IG views/shares/saves bhi dikhen.
+- Optional: Zapier mein Instagram connection dobara allow karein, "insights" permission ke saath, taake IG views/shares/saves bhi dikhen (abhi refuse ho raha hai).
+- IG followers 36 se 35 hue. Koi action zaroori nahi, bas note.
