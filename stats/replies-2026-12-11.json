@@ -1,0 +1,71 @@
+{
+  "date_pkt": "2026-12-11",
+  "run_time_pkt": "18:00 (scheduled community run)",
+  "summary": {
+    "instagram_replied": 4,
+    "instagram_skipped": 1,
+    "youtube_replied": 0,
+    "youtube_note": "All 4 YouTube comment threads on the channel's videos are authored by the channel itself (its own questions). No viewer comments to answer."
+  },
+  "entries": [
+    {
+      "platform": "instagram",
+      "post": "https://www.instagram.com/reel/Dgr8ZcMTxFc/",
+      "video_title": "Apple Pay is LIVE in Pakistan (which banks work)",
+      "username": "ch.feroze000",
+      "comment_id": "17950809282364412",
+      "comment_text": "@psychobytesdaily kr liya try",
+      "reply_text": "Zabardast! 🙌 Kaunsa bank add hua, Feroze bhai? Apple Pay chal gaya na? 😄",
+      "reply_id": "18118271201127954",
+      "note": "Follow-up under owner's earlier reply (2026-12-08); owner's last message was before this."
+    },
+    {
+      "platform": "instagram",
+      "post": "https://www.instagram.com/reel/Dgr8ZcMTxFc/",
+      "video_title": "Apple Pay is LIVE in Pakistan (which banks work)",
+      "username": "eman_abbaxi.07",
+      "comment_id": "17958530079056999",
+      "comment_text": "@psychobytesdaily krlya",
+      "reply_text": "Wah, mubarak ho 🎉 Kaunsa card sab se pehle add kiya? 💳",
+      "reply_id": "18111123053342929",
+      "note": "Follow-up under owner's earlier reply (2026-12-08)."
+    },
+    {
+      "platform": "instagram",
+      "post": "https://www.instagram.com/reel/DgnLsXzMZxc/",
+      "video_title": "7 psychology facts about people that most of us get wrong",
+      "username": "eman_abbaxi.07",
+      "comment_id": "18113044850245166",
+      "comment_text": "@psychobytesdaily 1",
+      "reply_text": "Ooh, #1 wala fact sach mein relatable hai 😄 Kis situation mein yaad aaya? 🧠",
+      "reply_id": "18182204974448825",
+      "note": "Answer to owner's question about which fact felt right."
+    },
+    {
+      "platform": "instagram",
+      "post": "https://www.instagram.com/reel/Dgmz5bsB2dP/",
+      "video_title": "3 psychology facts about girls",
+      "username": "its_qousain.0",
+      "comment_id": "18126964994473710",
+      "comment_text": "@psychobytesdaily slow down brooo cops ahead😭😭",
+      "reply_text": "Haha, cops ka alarm mil gaya 😭🚓 Thanks bro, speed ab slow 😅",
+      "reply_id": "18146189155622496",
+      "note": "Follow-up under thread where owner's reply has no text (possibly deleted)."
+    },
+    {
+      "platform": "instagram",
+      "post": "https://www.instagram.com/reel/Dgmz5bsB2dP/",
+      "video_title": "3 psychology facts about girls",
+      "username": "its_qousain.0",
+      "comment_id": "18115689149246746",
+      "comment_text": null,
+      "reply_text": "skipped: comment text is null (deleted or hidden by Instagram); owner's reply on this thread also has null text.",
+      "note": "Logged only."
+    }
+  ],
+  "checked_no_action_needed": [
+    "Instagram: all other top-level viewer comments on 4 reels already have an owner reply.",
+    "Instagram: reels Dgu7QVlBmXn and DgxgIwOStsF have no comments.",
+    "YouTube: 4 threads on videos RJfhVsKZgJA, vsScjix1QzQ, wgBVjAJKLS8, qi4hHNfyJMw are channel-authored; zero viewer comments."
+  ]
+}
