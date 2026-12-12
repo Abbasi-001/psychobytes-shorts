@@ -19,3 +19,5 @@
 | 2026-12-11 | TREND Why You Keep Checking Your Phone (variable reward: Skinner pigeons + Schultz dopamine) | https://youtube.com/shorts/_AeMbCdO5jA | https://www.instagram.com/reel/Dg0E5TJKrWf/ (+ story; Facebook skipped, not connected) |
 
 | 2026-12-12 | TREND Liars Don't Look Away (eye contact lie-detection myth: Global Deception Research Team 2006, Mann 2013, Bond & DePaulo 2006) | pending post 8:30 PM PKT | |
+
+| 2026-12-12 | Do Liars Look Away? | https://youtu.be/LIaFai3zTPY | https://www.instagram.com/reel/Dg22pbwh1dv/ |
