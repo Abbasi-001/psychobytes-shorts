@@ -4,6 +4,18 @@ Channel: PsychoBytes (@PsychoBytesDaily), YouTube channel id UC2KEcWDpsra72IvK_v
 
 ## DAILY SCHEDULE (owner 2026-12-08: moving to 2 Shorts/day, 1:41 PM + 8:41 PM PKT, once tools/task_prompts is applied) (owner, 2026-12-07): MAKE task 12:37 PM PKT → video ready + preview sent to owner by 3 PM; POST task 8:41 PM PKT (owner 2026-12-08: all Reels post between 8 and 9 PM; post_after = that day 20:30 +05:00) → publishes the ready Short to YouTube + Instagram with thumbnail/cover; recap 6:35 PM.
 
+## STYLE v5: VARIED VISUALS (owner, 12 Dec 2026) — overrides v4 where they differ
+Reference: docs review of "Do Liars Look Away?" (12 Dec) — the old look (2 stick-men standing in one clinic for 35 s with cards on top) is NOT allowed any more.
+- Plan the video as a SHOT LIST first (in script.json "shots": for every line: voiceover, visual/B-roll, motion/transition, on-screen text, duration). Change scene/visual every 3-4 s.
+- Dr. Byte appears ONLY where he helps (narrator moments, takeaway, CTA) — max ~3 of ~8 scenes. Never the same two characters standing in the same frame the whole video.
+- Every other scene = our own B-roll / motion graphics that EXPLAIN the idea: full-screen 2D scenes (canvas with opaque background) such as phone UI + notifications, chat bubbles, social situations with simple figures, brain diagrams, maps with counters, coin flips, meters, split screens, objects and visual metaphors; or other 3D sets (WD.mainStreet, other interiors, an interview room, etc.).
+- Motion with purpose: snap zoom, push-in, whip pan, wipe, match-cut, split-screen slide. No decoration-only clutter; max 2 text elements on screen at once.
+- Script shape: 1-2 s specific hook (no intro) → relatable example → concept in plain words → one useful takeaway → natural CTA. ONE central idea. ~30-40 s.
+- Claims: careful wording that matches the evidence ("in one experiment", "many researchers say"), no "always / 100%". Single studies are named as single studies. Mental health: no diagnosis.
+- Voice: am_puck ~1.12, short lines, pauses at "/" (split lines or commas), stressed word on its own phrase. Audio ~-14 LUFS, music 18-20 dB under voice.
+- Topic choice: for each topic note WHY people would watch (search/trend signal or common question), the viewer value, and the source + evidence level. Rotate angles and series; never repeat a hook type 3 days in a row.
+- Copyright-safe only: our own drawings/3D, royalty-free or own music.
+
 ## BRAND DECISIONS (Claude as channel runner, owner approved 9 Dec 2026: "tum channel run karte ho")
 - Niche: psychology facts with a DESI angle (Pakistani/South Asian everyday moments + real studies). English voiceover, 45-60 s Shorts/Reels, daily.
 - Positioning: for 15-30 y/o South Asians; explains awkward/emotional desi moments with real psychology in 60 s.
