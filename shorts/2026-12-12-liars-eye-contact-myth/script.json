@@ -1,0 +1,76 @@
+{
+ "title": "Liars Don't Look Away: The Eye Contact Myth",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.2,
+ "music": "bounce",
+ "sources": [
+  "Global Deception Research Team (2006), 'A World of Lies', Journal of Cross-Cultural Psychology 37(1):60-74, https://pmc.ncbi.nlm.nih.gov/articles/PMC2957901 \u2014 Study 1 across 58 countries: 63.66% mentioned gaze aversion as a way to tell liars, far more than any other belief (Study 2: 71.5% of respondents in 63 countries)",
+  "Bond & DePaulo (2006), 'Accuracy of deception judgments', Personality and Social Psychology Review, https://pubmed.ncbi.nlm.nih.gov/16859438/ \u2014 206 documents, people average 54% correct lie-truth judgments (chance = 50%)",
+  "Mann, Ewens, Shaw, Vrij, Leal & Hillman (2013), 'Lying eyes: Why liars seek deliberate eye contact', Psychiatry, Psychology and Law 20(3):452-461, https://researchportal.port.ac.uk/en/publications/lying-eyes-why-liars-seek-deliberate-eye-contact/ \u2014 81 liars vs 76 truth-tellers; liars showed more deliberate eye contact and said they did it to convince the interviewer and check they were believed"
+ ],
+ "lines": [
+  {
+   "text": "Think liars can't look you in the eye?",
+   "caps": "Think *liars | can't look | you in the *eye?"
+  },
+  {
+   "text": "In a study across fifty eight countries,",
+   "caps": "In a *study | across fifty | *eight countries,"
+  },
+  {
+   "text": "nearly two thirds named it as their top sign of lying.",
+   "caps": "nearly *two | thirds named | it as their | *top sign | of lying."
+  },
+  {
+   "text": "But here's the catch.",
+   "caps": "But here's | the *catch."
+  },
+  {
+   "text": "When researchers tested eighty one liars",
+   "caps": "When *researchers | tested eighty | *one liars"
+  },
+  {
+   "text": "against seventy six truth tellers,",
+   "caps": "against *seventy | six truth | tellers,"
+  },
+  {
+   "text": "the liars made more eye contact.",
+   "caps": "the liars | made *more | eye contact."
+  },
+  {
+   "text": "On purpose. They wanted to look believable.",
+   "caps": "On *purpose. | They wanted | to look | *believable."
+  },
+  {
+   "text": "And people trying to spot lies?",
+   "caps": "And *people | trying to | spot *lies?"
+  },
+  {
+   "text": "Right about fifty four percent of the time.",
+   "caps": "Right about | *fifty four | percent | of the time."
+  },
+  {
+   "text": "Barely better than a coin flip.",
+   "caps": "*Barely better | than a | coin *flip."
+  },
+  {
+   "text": "So a steady stare proves nothing.",
+   "caps": "So a *steady | stare | proves *nothing."
+  },
+  {
+   "text": "Be honest, do you look away, or stare, when you fib?",
+   "caps": "Be *honest, | do you | look *away, | or *stare, | when you fib?"
+  },
+  {
+   "text": "Comment which.",
+   "caps": "*Comment | which."
+  },
+  {
+   "text": "Because yes, liars can look you in the eye.",
+   "caps": "Because *yes, | liars can | look you | in the *eye."
+  }
+ ]
+}

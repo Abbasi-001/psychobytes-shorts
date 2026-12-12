@@ -1,0 +1,5 @@
+# Sources (checked 12 Dec 2026)
+- Global Deception Research Team (2006). A World of Lies. J. Cross-Cultural Psychology 37(1):60-74. https://pmc.ncbi.nlm.nih.gov/articles/PMC2957901 — Study 1 (58 countries): 63.66% mentioned gaze aversion as a way to tell liars, far more than any other belief. Study 2 (63 countries): 71.5% believe liars avoid eye contact.
+- Bond & DePaulo (2006). Accuracy of deception judgments. Personality and Social Psychology Review. https://pubmed.ncbi.nlm.nih.gov/16859438/ — 206 documents; average 54% correct lie-truth judgments (chance 50%).
+- Mann, Ewens, Shaw, Vrij, Leal & Hillman (2013). Lying eyes: Why liars seek deliberate eye contact. Psychiatry, Psychology and Law 20(3):452-461. https://researchportal.port.ac.uk/en/publications/lying-eyes-why-liars-seek-deliberate-eye-contact/ — 81 liars vs 76 truth-tellers; liars showed more deliberate eye contact and reported doing it to convince the interviewer and to check whether they were believed.
+- Trend source: trends.md 2026-12-09 #2 (liars & eye contact myth, @mindinsurvival ~696K likes); no 12 Dec trend section existed at 12:37 PM.
