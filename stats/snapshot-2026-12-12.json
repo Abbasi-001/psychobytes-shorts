@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-12",
+  "taken_at": "2026-12-12T19:00+05:00",
+  "previous_snapshot": "stats/snapshot-2026-12-11.json",
+  "instagram": {
+    "account": {
+      "followers_count": 37,
+      "media_count": 7
+    },
+    "insights_note": "Media insights still refused for all metrics: '(#10) Application does not have permission for this action'. Views/reach/shares/saved/reposts unavailable; using like_count/comments_count.",
+    "reels": [
+      {
+        "id": "17912742351599786",
+        "permalink": "https://www.instagram.com/reel/Dg0E5TJKrWf/",
+        "title": "Why you keep checking your phone",
+        "posted": "2026-12-11T15:43:51Z",
+        "likes": 21,
+        "comments": 0
+      },
+      {
+        "id": "18463647517130098",
+        "permalink": "https://www.instagram.com/reel/DgxgIwOStsF/",
+        "title": "Why slow walkers make you so angry",
+        "posted": "2026-12-10T15:44:08Z",
+        "likes": 10,
+        "comments": 0
+      },
+      {
+        "id": "18112298516308242",
+        "permalink": "https://www.instagram.com/reel/Dgu7QVlBmXn/",
+        "title": "Why you say What? then answer (echoic memory)",
+        "posted": "2026-12-09T15:42:49Z",
+        "likes": 8,
+        "comments": 0
+      },
+      {
+        "id": "17949362199364756",
+        "permalink": "https://www.instagram.com/reel/Dgr8ZcMTxFc/",
+        "title": "Apple Pay in Pakistan",
+        "posted": "2026-12-08T11:55:38Z",
+        "likes": 54,
+        "comments": 16
+      },
+      {
+        "id": "18128569798928214",
+        "permalink": "https://www.instagram.com/reel/DgptuAkhGs3/",
+        "title": "Why you overthink at night",
+        "posted": "2026-12-07T15:08:39Z",
+        "likes": 14,
+        "comments": 4
+      },
+      {
+        "id": "18032518676861091",
+        "permalink": "https://www.instagram.com/reel/DgnLsXzMZxc/",
+        "title": "7 psychology facts about people",
+        "posted": "2026-12-06T15:32:21Z",
+        "likes": 15,
+        "comments": 14
+      },
+      {
+        "id": "18016246097770405",
+        "permalink": "https://www.instagram.com/reel/Dgmz5bsB2dP/",
+        "title": "3 psychology facts about girls",
+        "posted": "2026-12-06T12:04:20Z",
+        "likes": 26,
+        "comments": 15
+      }
+    ],
+    "totals": {
+      "likes": 148,
+      "comments": 49,
+      "views": null,
+      "shares": null,
+      "saved": null,
+      "reposts": null
+    }
+  },
+  "youtube": {
+    "channel": {
+      "subscriberCount": 7,
+      "viewCount": 524,
+      "videoCount": 7
+    },
+    "videos": [
+      { "id": "_AeMbCdO5jA", "title": "Why You Keep Checking Your Phone", "views": 216, "likes": 3, "comments": 1, "note": "not in 2026-12-11 snapshot list; added today" },
+      { "id": "vsScjix1QzQ", "title": "Why You Say What? Then Answer Anyway", "views": 8, "likes": 1, "comments": 1 },
+      { "id": "wgBVjAJKLS8", "title": "Apple Pay in Pakistan: Which Banks Work?", "views": 26, "likes": 1, "comments": 1 },
+      { "id": "qi4hHNfyJMw", "title": "Why You Overthink at Night", "views": 4, "likes": 2, "comments": 1 },
+      { "id": "jWXrL9DNcV4", "title": "People Like You More Than You Think (Day 1)", "views": 15, "likes": 2, "comments": 0 },
+      { "id": "8H_MNfkJ4jY", "title": "3 Psychology Facts About Girls", "views": 254, "likes": 5, "comments": 0 },
+      { "id": "K7iGJ70DFYY", "title": "Nobody Noticed (Science Proves It)", "views": 0, "likes": 0, "comments": 0, "note": "private test upload" },
+      { "id": "RJfhVsKZgJA", "title": "Why Slow Walkers Make You So Angry", "views": 3, "likes": 0, "comments": 1 }
+    ],
+    "totals": {
+      "views_video_sum": 526,
+      "likes_video_sum": 14,
+      "viewer_comments": 0,
+      "channel_prompt_comments": 5
+    },
+    "analytics": {
+      "range": "2026-12-01..2026-12-12",
+      "note": "Analytics lags 2-3 days. Channel-level query used.",
+      "totals": {
+        "views": 299,
+        "likes": 10,
+        "shares": 3,
+        "comments": 3,
+        "subscribersGained": 6
+      }
+    }
+  },
+  "combined": {
+    "views_known": 524,
+    "views_note": "YT channel total (IG views unavailable)",
+    "likes": 162,
+    "followers_ig": 37,
+    "subscribers_yt": 7,
+    "shares_known": 3
+  },
+  "deltas_vs_2026-12-11": {
+    "yt_channel_views": 212,
+    "yt_same_7_videos_views": "302 -> 310 (+8)",
+    "yt_new_short_views": 216,
+    "ig_likes": 20,
+    "yt_likes": 3,
+    "likes_total": 23,
+    "ig_comments": 1,
+    "yt_comments_viewer": 0,
+    "ig_followers": 2,
+    "yt_subscribers": 0,
+    "shares": "0 (YT analytics 3 vs 3)",
+    "reposts": "n/a",
+    "saves": "n/a"
+  },
+  "safety_net_7pm": "IG: all viewer comments already have an owner reply (checked all 7 reels, incl. nested threads). Nothing new to reply to. YT: 0 viewer comments; 5 threads are channel's own prompts. Nothing posted in this run."
+}
