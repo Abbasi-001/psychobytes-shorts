@@ -1,0 +1,58 @@
+{
+ "title": "Why Does Seen With No Reply Hurt?",
+ "voice": "am_puck",
+ "speed": 1.12,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.2,
+ "music": "bounce",
+ "sources": [
+  "Business Recorder, 8 Dec 2026, 'Apple Pay arrives in Pakistan' — Faysal Bank, Meezan Bank, Allied Bank, JazzCash and UBL among the first; easypaisa confirmed on Facebook; Pakistan not yet on Apple's official country list",
+  "ProPakistani, 8 Dec 2026, 'Apple Pay Officially Launches in Pakistan' — easypaisa: all Visa cards incl. classic, platinum, virtual; Allied Bank: Visa debit cards; Bank Alfalah: Apple Pay on its Internet Payment Gateway (merchant checkout)",
+  "PhotoNews Pakistan, 8 Dec 2026 — UBL: eligible Visa and Mastercard debit; Faysal: specific Mastercard debit, Noor and prepaid cards; JazzCash: physical and virtual Mastercard debit, PayPak not supported",
+  "Profit / Daily Pakistan / Insight Pakistan, 8 Dec 2026 — Meezan Bank customers report adding debit cards; HBL named in early reports but not confirmed"
+ ],
+ "lines": [
+  {
+   "text": "Seen. No reply.",
+   "caps": "*Seen. | No *reply."
+  },
+  {
+   "text": "Why does that tiny word hurt so much?",
+   "caps": "Why does that | *tiny word | hurt | so *much?"
+  },
+  {
+   "text": "Psychologists tested this with a simple online ball game.",
+   "caps": "Psychologists | *tested this | with a simple | online *ball game."
+  },
+  {
+   "text": "Two players kept passing the ball, but never to the third.",
+   "caps": "Two players | kept *passing | the ball, | but never | to the *third."
+  },
+  {
+   "text": "Even with strangers, and even in a game, people felt hurt and left out.",
+   "caps": "Even with | *strangers, | and even | in a *game, | people felt | *hurt | and left out."
+  },
+  {
+   "text": "One brain scan study even linked it to areas tied to pain.",
+   "caps": "One *brain scan | study | linked it | to areas | tied to *pain."
+  },
+  {
+   "text": "So seen, with no reply, can feel like being left out of the game.",
+   "caps": "So *seen, | with no reply, | can feel like | being *left out | of the game."
+  },
+  {
+   "text": "But often there are other reasons. Busy, tired, or not sure what to say.",
+   "caps": "But often | there are | *other reasons. | *Busy, | tired, | or not sure | what to say."
+  },
+  {
+   "text": "So give it time, before your brain writes the worst story.",
+   "caps": "So give it | *time, | before your brain | writes the | *worst story."
+  },
+  {
+   "text": "Does seen bother you? Comment yes or no.",
+   "caps": "Does *seen | bother you? | Comment | *yes or no.",
+   "gap": 0.3
+  }
+ ]
+}
