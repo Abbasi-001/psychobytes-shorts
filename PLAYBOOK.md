@@ -15,6 +15,7 @@ Reference: docs review of "Do Liars Look Away?" (12 Dec) — the old look (2 sti
 - Voice: am_puck ~1.12, short lines, pauses at "/" (split lines or commas), stressed word on its own phrase. Audio ~-14 LUFS, music 18-20 dB under voice.
 - Topic choice: for each topic note WHY people would watch (search/trend signal or common question), the viewer value, and the source + evidence level. Rotate angles and series; never repeat a hook type 3 days in a row.
 - Copyright-safe only: our own drawings/3D, royalty-free or own music.
+- OUR CHARACTER IN B-ROLL (owner, 12 Dec): when a 2D B-roll scene needs a person (players, friends, the viewer, someone texting), draw OUR character with tools/psychobytes/byte2d.js (2D Dr. Byte: round head, side-part hair, glasses, lab coat, teal tie) instead of generic stick figures; vary mood/pose/size. Others in the scene can be simple grey figures. Reference reel: shorts/2026-12-13-seen-no-reply-ostracism (approved style, 12 Dec).
 
 ## BRAND DECISIONS (Claude as channel runner, owner approved 9 Dec 2026: "tum channel run karte ho")
 - Niche: psychology facts with a DESI angle (Pakistani/South Asian everyday moments + real studies). English voiceover, 45-60 s Shorts/Reels, daily.
