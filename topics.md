@@ -23,3 +23,5 @@
 | 2026-12-12 | Do Liars Look Away? | https://youtu.be/LIaFai3zTPY | https://www.instagram.com/reel/Dg22pbwh1dv/ |
 
 | 2026-12-13 | Why Seen With No Reply Hurts (v5 style) | ready, posts 13 Dec |
+
+| 2026-12-13 | Why Seen With No Reply Hurts (ostracism / Cyberball) | not uploaded (YouTube is documentary-only now) | https://www.instagram.com/reel/Dg5Odj5zrTw/ (+ cover story; Facebook skipped, not connected) |
