@@ -1,27 +1,26 @@
-# PsychoBytes recap — 12 Dec 2026, 7 PM
+# PsychoBytes recap — 13 Dec 2026, 7 PM
 
 📊 **Aaj ke total**
-- Views: **524** YouTube channel (+212 kal se, 312). Instagram views abhi bhi nahi milte (permission refuse ho raha hai).
-- Likes: **162** (IG 148 +20, YT 14 +3) → **+23** kal se
+- Views: **303** YT (Analytics, 1–13 Dec) → **+4** kal se (299). IG views permission ki wajah se nahi milte.
+- Likes: **164** (IG 153, +5 · YT 11, +1)
 - Shares: **3** (YT Analytics, no change) · Saves/Reposts: IG nahi deta
-- Followers: IG **37** (+2, kal 35) · YT subscribers **7** (+0)
-- Note: +212 mein se 216 naye phone-checking Short ke hain. Purani 7 videos: 302 → 310 (+8).
+- Followers: IG **38** (+1, kal 37) · YT subscribers **8** (+1, API)
+- Note: YT Analytics 2–3 din late hota hai, is liye Liars reel (12 Dec raat) ka poora count abhi nahi aaya.
 
-🎯 **Goal (8 Jan 2027):** YT views 524/10,000 · YT subs 7/1000 · IG followers 37/1000
-
-🏆 **Best reel aaj:** "Why You Keep Checking Your Phone" — YT **216 views** (pehle din), IG 21 likes.
+🏆 **Best reel (IG):** "Apple Pay in Pakistan" — 54 likes, 16 comments. Aaj ke YT per-video views verify nahi ho sake.
 
 💬 **Comments**
-- IG: naya unanswered comment koi nahi. Saare viewer comments ka reply pehle se ho chuka hai. Aaj 0 naye reply.
-- YT: 0 viewer comments. Sirf channel ke apne 5 prompts hain (channel ke apne sawal, inka reply nahi kiya).
-- Skipped: kuch nahi.
+- IG: 19 viewer comments check kiye (8 reels). 6 PM ke baad koi naya comment nahi aaya; sab ka reply pehle se hai. Naye replies: **0**.
+- Skipped: 1 comment (@m3ow1x_y4pp3r, "3 Facts About Girls") ka text null hai, media-only ya removed. Reply nahi kiya.
+- YT: comments API se read nahi hue ("video not found"). Replies: **0**. YT Studio mein manually check karein.
 
-🎬 **Aaj raat 8:41 PM (8-9 baje):** "Liars Don't Look Away" — eye contact wala lie-detection myth. Ready hai.
-🎬 **Kal ka topic:** "Why You Keep Checking Your Phone — PART 2" (PLAYBOOK rule 4 ke mutabiq content_plan mein top par add kiya). Uske baad: 3 Psychology Facts About Girls — PART 2 (DAY 3B).
+🎬 **Aaj raat 8:41 PM:** "Why 'Seen' With No Reply Hurts" (ready, v5).
+- Correction: pichle recap mein "Liars Don't Look Away" ko aaj raat bataya tha. Woh 12 Dec ko 10:37 PM par already post ho chuka hai.
+🎬 **Kal (14 Dec):** content plan ke mutabiq "Why You Keep Checking Your Phone — PART 2". Alternate: trend #1 "Why We're Harshest With the People We Love Most".
 
-💡 **Idea (numbers se):** "Why you keep [roz ki aadat]" wala trend reel YT par 216 views le gaya, jabke pichle do trend Shorts ko 3 aur 8 views mile. Agle trend picks ko isi shape mein banayein: everyday habit + ek self-check sawal. PLAYBOOK section 0 mein note add kiya.
+💡 **Idea (IG numbers se):** Apple Pay (practical, Pakistan-specific) ko 16 comments mile, jabke 9–11 Dec ke teen trend reels par 0 comments aaye. Har hafte ek practical/local topic rakhein, comments ke liye. PLAYBOOK mein abhi nahi likha, kyunki YT numbers verify nahi ho sake.
 
 ⚠️ **Aap se chahiye:**
-- Optional: Zapier mein Instagram "insights" permission dobara allow karein, taake IG views/shares/saves bhi dikhen. Abhi bhi refuse ho raha hai.
-- Kal ka Part 2 topic mein change chahiye to bata dein. Girls Part 2 pehle chalana ho to content_plan.md mein DAY 3A ko neeche le jana hoga.
-- Kuch aur nahi.
+- YT Studio mein comments check karein. API se nahi aa rahe.
+- Zapier mein Instagram insights permission dobara allow karein (views/shares/saves ke liye). Abhi bhi refuse ho raha hai.
+- YT Data API ka connection check karein: video list khali aa rahi hai aur channel videoCount 1 dikha raha hai.
