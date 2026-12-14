@@ -1,0 +1,232 @@
+{
+  "date_pkt": "2026-12-14",
+  "run_time_pkt": "18:00",
+  "summary": {
+    "instagram": {
+      "media_checked": 10,
+      "comments_seen": 19,
+      "new_replies_this_run": 0,
+      "open_after_run": 0,
+      "paging_note": "second page request returned no further media"
+    },
+    "youtube": {
+      "threads_seen": 0,
+      "new_replies_this_run": 0,
+      "note": "commentThreads with allThreadsRelatedToChannelId returned 0 items; channels API shows videoCount 1, subscriberCount 8."
+    }
+  },
+  "comments": [
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgr8ZcMTxFc/ (Apple Pay is LIVE in Pakistan)",
+      "username": "armghan_jutt1",
+      "comment_text": "👏",
+      "comment_timestamp": "2026-12-08T16:50:34+0000",
+      "reply_text": "Thanks yaar 🙌 Aap kaunsa bank use karte ho?",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgr8ZcMTxFc/ (Apple Pay is LIVE in Pakistan)",
+      "username": "ch.feroze000",
+      "comment_text": "❤️",
+      "comment_timestamp": "2026-12-08T15:30:45+0000",
+      "reply_text": "Shukriya ❤️ Apple Pay try kiya ya abhi soch rahe ho? 😄",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; thread continued by channel (ABL follow-up answered)"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgr8ZcMTxFc/ (Apple Pay is LIVE in Pakistan)",
+      "username": "a_hmadd1234",
+      "comment_text": "Geooooo🔥",
+      "comment_timestamp": "2026-12-08T15:21:04+0000",
+      "reply_text": "Geo bhai 🔥🔥 Agla topic kya chahiye? Batao 👀",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgr8ZcMTxFc/ (Apple Pay is LIVE in Pakistan)",
+      "username": "eman_abbaxi.07",
+      "comment_text": "💝",
+      "comment_timestamp": "2026-12-08T14:43:10+0000",
+      "reply_text": "Thank you 💝 Apple Pay add kar liya?",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; thread continued by channel"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgr8ZcMTxFc/ (Apple Pay is LIVE in Pakistan)",
+      "username": "spiderman_tune_churaya_mera",
+      "comment_text": "Jazzcash not working",
+      "comment_timestamp": "2026-12-08T13:01:07+0000",
+      "reply_text": "@spiderman_tune_churaya_mera Oh 😕 abhi JazzCash par sirf Mastercard debit card chal raha hai... (troubleshooting reply)",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/DgptuAkhGs3/ (Why you overthink at night)",
+      "username": "eman_abbaxi.07",
+      "comment_text": "💝",
+      "comment_timestamp": "2026-12-08T14:43:03+0000",
+      "reply_text": "Aww thank you 💝 Raat ko overthinking aapko bhi hoti hai? 5-minute wala fix try kiya? 🧠",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/DgptuAkhGs3/ (Why you overthink at night)",
+      "username": "abdullahjanjua64",
+      "comment_text": "Alright bro🥀",
+      "comment_timestamp": "2026-12-07T16:17:17+0000",
+      "reply_text": "Haha thanks bro 🥀 Overthinking at night hits different na? 😅",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/DgnLsXzMZxc/ (7 psychology facts about people)",
+      "username": "eman_abbaxi.07",
+      "comment_text": "💝",
+      "comment_timestamp": "2026-12-08T14:42:53+0000",
+      "reply_text": "Shukriya 💝 In 7 facts mein se kaunsa sab se sahi laga?",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/DgnLsXzMZxc/ (7 psychology facts about people)",
+      "username": "x.r4mann",
+      "comment_text": "Heavyyy",
+      "comment_timestamp": "2026-12-07T08:12:40+0000",
+      "reply_text": "@x.r4mann Heavy hi hai 😅 kaunsa fact sab se zyada laga? Aaj raat overthinking wali video aa rahi hai 👀",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; note the 'video coming tonight' line was a past channel promise, not made in this run"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/DgnLsXzMZxc/ (7 psychology facts about people)",
+      "username": "v4mp1re._.143",
+      "comment_text": "👏",
+      "comment_timestamp": "2026-12-07T03:10:12+0000",
+      "reply_text": "@v4mp1re._.143 🙌",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/DgnLsXzMZxc/ (7 psychology facts about people)",
+      "username": "v4mp1re._.143",
+      "comment_text": "Bro use bg music too.",
+      "comment_timestamp": "2026-12-07T03:10:10+0000",
+      "reply_text": "@v4mp1re._.143 hehe",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/DgnLsXzMZxc/ (7 psychology facts about people)",
+      "username": "armghan_jutt1",
+      "comment_text": "👏👏",
+      "comment_timestamp": "2026-12-07T02:21:07+0000",
+      "reply_text": "@armuganjutt 🎀",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run (reply tagged a slightly different handle)"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/DgnLsXzMZxc/ (7 psychology facts about people)",
+      "username": "whoskhurram",
+      "comment_text": "💖💖",
+      "comment_timestamp": "2026-12-06T15:37:51+0000",
+      "reply_text": "@whoskhurram 😜",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgmz5bsB2dP/ (3 psychology facts about girls)",
+      "username": "eman_abbaxi.07",
+      "comment_text": "💝",
+      "comment_timestamp": "2026-12-08T14:42:43+0000",
+      "reply_text": "Thanks a lot 💝 Kaunsa fact relatable tha? Part 2 aa raha hai 👀",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; 'Part 2' line was a past channel promise"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgmz5bsB2dP/ (3 psychology facts about girls)",
+      "username": "m3ow1x_y4pp3r",
+      "comment_text": "(no text: sticker/empty comment)",
+      "comment_timestamp": "2026-12-06T14:28:30+0000",
+      "reply_text": "(channel reply has no text)",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; comment text is null in API"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgmz5bsB2dP/ (3 psychology facts about girls)",
+      "username": "whoskhurram",
+      "comment_text": "Yk ball mate 🔥",
+      "comment_timestamp": "2026-12-06T13:45:16+0000",
+      "reply_text": "@whoskhurram thank u for your appreciation 💕",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgmz5bsB2dP/ (3 psychology facts about girls)",
+      "username": "x.r4mann",
+      "comment_text": "❤️",
+      "comment_timestamp": "2026-12-06T13:03:07+0000",
+      "reply_text": "@x.r4mann Thank you ❤️ teeno mein se kaunsa fact sach laga?",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgmz5bsB2dP/ (3 psychology facts about girls)",
+      "username": "m3ow1x_y4pp3r",
+      "comment_text": "Waiting for p4 bro 😋",
+      "comment_timestamp": "2026-12-06T12:33:38+0000",
+      "reply_text": "Thank u for ur support🎀",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    },
+    {
+      "platform": "instagram",
+      "video": "https://www.instagram.com/reel/Dgmz5bsB2dP/ (3 psychology facts about girls)",
+      "username": "armghan_jutt1",
+      "comment_text": "👏",
+      "comment_timestamp": "2026-12-06T12:28:27+0000",
+      "reply_text": "@armuganjutt thank u for ur support🎀",
+      "status": "already_replied",
+      "posted_this_run": false,
+      "note": "already replied before this run; no new reply posted"
+    }
+  ],
+  "owner_attention": [
+    "Two past channel replies (Dec 6-7) promised upcoming content: 'Part 2 aa raha hai' on the 3-facts reel and 'Aaj raat overthinking wali video aa rahi hai' on the 7-facts reel. Not verified; not repeated or extended in this run."
+  ]
+}
