@@ -1,26 +1,27 @@
-# PsychoBytes recap — 13 Dec 2026, 7 PM
+# PsychoBytes recap — 14 Dec 2026, 7 PM
 
 📊 **Aaj ke total**
-- Views: **303** YT (Analytics, 1–13 Dec) → **+4** kal se (299). IG views permission ki wajah se nahi milte.
-- Likes: **164** (IG 153, +5 · YT 11, +1)
+- Views: **528** YT (Analytics, 1–14 Dec) → **+225** kal se (303). IG views permission ki wajah se nahi milte.
+- Likes: **180** (IG 166, +13 · YT 14, +3)
 - Shares: **3** (YT Analytics, no change) · Saves/Reposts: IG nahi deta
-- Followers: IG **38** (+1, kal 37) · YT subscribers **8** (+1, API)
-- Note: YT Analytics 2–3 din late hota hai, is liye Liars reel (12 Dec raat) ka poora count abhi nahi aaya.
+- Followers: IG **38** (+0) · YT subscribers **8** (+0)
+- Note: YT Analytics 2–3 din late hota hai, is liye +225 mein kal ke Liars/Seen reels ke late views bhi shamil ho sakte hain.
 
-🏆 **Best reel (IG):** "Apple Pay in Pakistan" — 54 likes, 16 comments. Aaj ke YT per-video views verify nahi ho sake.
+🏆 **Best reel (IG):** "Apple Pay in Pakistan" — 54 likes, 16 comments (abhi bhi sab se upar). YT per-video views nahi aa rahe.
 
 💬 **Comments**
-- IG: 19 viewer comments check kiye (8 reels). 6 PM ke baad koi naya comment nahi aaya; sab ka reply pehle se hai. Naye replies: **0**.
-- Skipped: 1 comment (@m3ow1x_y4pp3r, "3 Facts About Girls") ka text null hai, media-only ya removed. Reply nahi kiya.
-- YT: comments API se read nahi hue ("video not found"). Replies: **0**. YT Studio mein manually check karein.
+- IG: sab 9 reels ke viewer comments check kiye. Sab ka reply pehle se hai. Koi naya comment nahi. Naye replies: **0**.
+- Skipped: 2 comments (@m3ow1x_y4pp3r) ka text null hai, sticker ya media-only. Reply nahi kiya.
+- YT: API se 0 comments aa rahe hain, lekin Analytics mein 5 comments dikhe hain. Replies: **0**. YT Studio mein check karein.
 
-🎬 **Aaj raat 8:41 PM:** "Why 'Seen' With No Reply Hurts" (ready, v5).
-- Correction: pichle recap mein "Liars Don't Look Away" ko aaj raat bataya tha. Woh 12 Dec ko 10:37 PM par already post ho chuka hai.
-🎬 **Kal (14 Dec):** content plan ke mutabiq "Why You Keep Checking Your Phone — PART 2". Alternate: trend #1 "Why We're Harshest With the People We Love Most".
+🎬 **Aaj raat 8:41 PM:** "Why Your Rizz Isn't Broken (It's Your Questions)" (ready, IG aur YT).
+🎬 **Kal (15 Dec) 8:41 PM:** "Why Some Friendships Survive Months of Silence" (ready, v5).
 
-💡 **Idea (IG numbers se):** Apple Pay (practical, Pakistan-specific) ko 16 comments mile, jabke 9–11 Dec ke teen trend reels par 0 comments aaye. Har hafte ek practical/local topic rakhein, comments ke liye. PLAYBOOK mein abhi nahi likha, kyunki YT numbers verify nahi ho sake.
+💡 **Idea:** YT views 225 badhe, lekin per-video data nahi aa raha, is liye pata nahi kaunsi reel ne views laye. Jab tak YT per-video numbers na aayein, PLAYBOOK mein naya rule nahi likha. Pehle YT Studio se ek baar dekh lein ke +225 kis reel se aaye.
 
 ⚠️ **Aap se chahiye:**
-- YT Studio mein comments check karein. API se nahi aa rahe.
+- YT Studio mein comments check karein. API se 0 aa rahe hain, lekin Analytics mein 5 comments hain.
 - Zapier mein Instagram insights permission dobara allow karein (views/shares/saves ke liye). Abhi bhi refuse ho raha hai.
-- YT Data API ka connection check karein: video list khali aa rahi hai aur channel videoCount 1 dikha raha hai.
+- YouTube Data connection check karein: videos list khali aa rahi hai aur channel videoCount 1 dikha raha hai.
+
+Sources: YouTube Analytics API (channel totals, 1–14 Dec); Instagram Graph API (account, media, comments); YouTube Data API (channel, videos, commentThreads).

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-14",
+  "taken_at": "2026-12-14T18:53+05:00",
+  "previous_snapshot": "stats/snapshot-2026-12-13.json",
+  "instagram": {
+    "account": { "followers_count": 38, "media_count": 9 },
+    "insights_note": "Media insights refused again: '(#10) Application does not have permission for this action' (tested on 2 reels). Views/reach/shares/saved/reposts unavailable; using like_count/comments_count.",
+    "reels": [
+      { "id": "18067807355798235", "permalink": "https://www.instagram.com/reel/Dg5Odj5zrTw/", "title": "Why Seen With No Reply Hurts", "posted": "2026-12-13T15:43:15Z", "likes": 12, "comments": 0 },
+      { "id": "18132326329870028", "permalink": "https://www.instagram.com/reel/Dg22pbwh1dv/", "title": "Do liars look away?", "posted": "2026-12-12T17:36:52Z", "likes": 6, "comments": 0 },
+      { "id": "17912742351599786", "permalink": "https://www.instagram.com/reel/Dg0E5TJKrWf/", "title": "Why you keep checking your phone", "posted": "2026-12-11T15:43:51Z", "likes": 21, "comments": 0 },
+      { "id": "18463647517130098", "permalink": "https://www.instagram.com/reel/DgxgIwOStsF/", "title": "Why slow walkers make you so angry", "posted": "2026-12-10T15:44:08Z", "likes": 10, "comments": 0 },
+      { "id": "18112298516308242", "permalink": "https://www.instagram.com/reel/Dgu7QVlBmXn/", "title": "Why you say What? then answer (echoic memory)", "posted": "2026-12-09T15:42:49Z", "likes": 8, "comments": 0 },
+      { "id": "17949362199364756", "permalink": "https://www.instagram.com/reel/Dgr8ZcMTxFc/", "title": "Apple Pay in Pakistan", "posted": "2026-12-08T11:55:38Z", "likes": 54, "comments": 16 },
+      { "id": "18128569798928214", "permalink": "https://www.instagram.com/reel/DgptuAkhGs3/", "title": "Why you overthink at night", "posted": "2026-12-07T15:08:39Z", "likes": 14, "comments": 4 },
+      { "id": "18032518676861091", "permalink": "https://www.instagram.com/reel/DgnLsXzMZxc/", "title": "7 psychology facts about people", "posted": "2026-12-06T15:32:21Z", "likes": 15, "comments": 14 },
+      { "id": "18016246097770405", "permalink": "https://www.instagram.com/reel/Dgmz5bsB2dP/", "title": "3 psychology facts about girls", "posted": "2026-12-06T12:04:20Z", "likes": 26, "comments": 15 }
+    ],
+    "totals": { "likes": 166, "comments": 49, "views": null, "shares": null, "saved": null, "reposts": null }
+  },
+  "youtube": {
+    "analytics": {
+      "range": "2026-12-01..2026-12-14",
+      "note": "Channel-level totals only (per-video dimension query returned 400). Analytics lags 2-3 days, so the range is not directly comparable to the 12-01..12-13 snapshot.",
+      "totals": { "views": 528, "likes": 14, "shares": 3, "comments": 5, "subscribersGained": 6 }
+    },
+    "data_api": {
+      "channel": { "subscriberCount": 8, "viewCount": 14, "videoCount": 1 },
+      "note": "videos.list returned 0 items for all 8 posted IDs; commentThreads returned 0 threads. Channel viewCount (14) does not match Analytics (528) and is not used for deltas."
+    },
+    "comments": "Not readable via API (0 threads). Analytics reports 5 comments in range; check YouTube Studio manually."
+  },
+  "combined": {
+    "views_known": 528,
+    "views_note": "YT Analytics views only (IG views unavailable)",
+    "likes": 180,
+    "likes_note": "IG 166 + YT Analytics 14",
+    "followers_ig": 38,
+    "subscribers_yt": 8,
+    "shares_known": 3
+  },
+  "deltas_vs_2026-12-13": {
+    "yt_analytics_views": 225,
+    "yt_analytics_likes": 3,
+    "yt_analytics_comments": 1,
+    "yt_analytics_shares": 0,
+    "yt_analytics_subscribers_gained": 0,
+    "ig_likes": 13,
+    "ig_comments": 0,
+    "ig_followers": 0,
+    "ig_media_count": 1,
+    "yt_subscribers_api": 0
+  },
+  "safety_net_7pm": "IG: all viewer comments on all 9 reels already have an owner reply (nested threads checked). Skipped null-text comments (m3ow1x_y4pp3r x2, media-only). YT: no threads readable via API; 0 replies posted. Nothing posted to any platform in this run."
+}
