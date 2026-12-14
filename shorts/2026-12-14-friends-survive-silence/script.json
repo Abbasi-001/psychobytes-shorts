@@ -1,0 +1,60 @@
+{
+ "title": "Why Some Friendships Survive Months of Silence",
+ "voice": "am_puck",
+ "speed": 1.12,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.2,
+ "music": "bounce",
+ "sources": [
+  "Roberts & Dunbar 2015, 'Managing Relationship Decay', Human Nature 26(4):426-450 \u2014 25 students followed for 18 months after leaving school; friendships lost more emotional closeness than family ties; the decline was smaller when more effort was invested (contact for women, shared activities for men)",
+  "Liu, Rim, Min & Min 2023, 'The Surprise of Reaching Out: Appreciated More Than We Think', JPSP 124(4):754-771 \u2014 preregistered experiments, 5,900+ participants (APA press release 2022): people underestimate how much others appreciate being reached out to, more so when the contact is surprising"
+ ],
+ "lines": [
+  {
+   "text": "Six months. No texts.",
+   "caps": "*Six months. | No *texts."
+  },
+  {
+   "text": "Then one call, and it's like no time passed.",
+   "caps": "Then *one call, | and it's like | no time *passed."
+  },
+  {
+   "text": "So why do some friendships survive the silence?",
+   "caps": "So why do | some *friendships | survive | the *silence?"
+  },
+  {
+   "text": "One study followed students for eighteen months after school.",
+   "caps": "One study | *followed | students | for *18 months | after school."
+  },
+  {
+   "text": "Friendships faded way more than family ties.",
+   "caps": "*Friendships | faded | way more | than *family ties."
+  },
+  {
+   "text": "But when people kept putting in effort, the fade was smaller.",
+   "caps": "But when people | kept putting in | *effort, | the fade | was *smaller."
+  },
+  {
+   "text": "And here's the twist. In experiments with almost six thousand people,",
+   "caps": "And here's | the *twist. | In experiments | with almost | *6,000 people,"
+  },
+  {
+   "text": "people underestimated how much a random hello is appreciated.",
+   "caps": "people | *underestimated | how much | a random *hello | is appreciated."
+  },
+  {
+   "text": "Especially when it comes out of nowhere.",
+   "caps": "Especially | when it comes | out of *nowhere."
+  },
+  {
+   "text": "So that friend you miss? Text them first.",
+   "caps": "So that | *friend | you miss? | Text them *first."
+  },
+  {
+   "text": "Who's that person for you? Tag them.",
+   "caps": "Who's that | *person | for you? | *Tag them.",
+   "gap": 0.3
+  }
+ ]
+}
