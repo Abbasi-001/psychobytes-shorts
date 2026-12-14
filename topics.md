@@ -29,3 +29,5 @@
 | 2026-12-14 | Why Your Rizz Isn't Broken (asking follow-up questions: Huang et al. 2017, Tamir & Mitchell 2012) | cinematic-film night; ready, posts 14 Dec 8:41 PM PKT Instagram | |
 
 | 2026-12-14 | TREND Why Some Friendships Survive Months of Silence (Roberts & Dunbar 2015; Liu et al. 2022/2023) | v5; ready, posts 15 Dec 8:41 PM PKT | |
+
+| 2026-12-14 | POSTED Why Your Rizz Isn't Broken (follow-up questions: Huang et al. 2017, Tamir & Mitchell 2012) | no YouTube (documentary-only now) | https://www.instagram.com/reel/Dg7zR62h92z/ (+ cover story; Facebook skipped, not connected) |
