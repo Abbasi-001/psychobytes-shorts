@@ -25,3 +25,5 @@
 | 2026-12-13 | Why Seen With No Reply Hurts (v5 style) | ready, posts 13 Dec |
 
 | 2026-12-13 | Why Seen With No Reply Hurts (ostracism / Cyberball) | not uploaded (YouTube is documentary-only now) | https://www.instagram.com/reel/Dg5Odj5zrTw/ (+ cover story; Facebook skipped, not connected) |
+
+| 2026-12-14 | Why Your Rizz Isn't Broken (asking follow-up questions: Huang et al. 2017, Tamir & Mitchell 2012) | cinematic-film night; ready, posts 14 Dec 8:41 PM PKT Instagram | |

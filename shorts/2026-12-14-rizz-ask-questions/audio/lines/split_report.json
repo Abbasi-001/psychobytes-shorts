@@ -1,0 +1,101 @@
+[
+ {
+  "id": 1,
+  "take": "T01_hook",
+  "start": 0.0,
+  "end": 2.031,
+  "speech_s": 1.98,
+  "letters": 34,
+  "lps": 17.16,
+  "text": "Your rizz isn't broken. Your questions are.",
+  "flag": false
+ },
+ {
+  "id": 2,
+  "take": "T02_study",
+  "start": 0.0,
+  "end": 2.479,
+  "speech_s": 2.13,
+  "letters": 39,
+  "lps": 18.31,
+  "text": "Harvard researchers studied real speed dates.",
+  "flag": false
+ },
+ {
+  "id": 3,
+  "take": "T02_study",
+  "start": 2.479,
+  "end": 7.529,
+  "speech_s": 4.29,
+  "letters": 63,
+  "lps": 14.69,
+  "text": "In one study, people who asked more follow-up questions got more second dates.",
+  "flag": false
+ },
+ {
+  "id": 4,
+  "take": "T02_study",
+  "start": 7.529,
+  "end": 10.321,
+  "speech_s": 2.02,
+  "letters": 35,
+  "lps": 17.36,
+  "text": "Not louder. Not smoother. Just more curious.",
+  "flag": false
+ },
+ {
+  "id": 5,
+  "take": "T02_study",
+  "start": 10.321,
+  "end": 14.012,
+  "speech_s": 2.92,
+  "letters": 52,
+  "lps": 17.78,
+  "text": "Why? Talking about yourself lights up the brain's reward system.",
+  "flag": false
+ },
+ {
+  "id": 6,
+  "take": "T02_study",
+  "start": 14.012,
+  "end": 16.801,
+  "speech_s": 2.34,
+  "letters": 41,
+  "lps": 17.55,
+  "text": "So when you ask, and really listen, people feel seen.",
+  "flag": false
+ },
+ {
+  "id": 7,
+  "take": "T03_close",
+  "start": 0.0,
+  "end": 2.469,
+  "speech_s": 2.09,
+  "letters": 34,
+  "lps": 16.27,
+  "text": "Try it tonight. Ask one follow-up question.",
+  "flag": false
+ },
+ {
+  "id": 8,
+  "take": "T03_close",
+  "start": 2.469,
+  "end": 4.945,
+  "speech_s": 1.74,
+  "letters": 28,
+  "lps": 16.11,
+  "text": "No lines. No tricks. Just attention.",
+  "flag": false
+ },
+ {
+  "id": 9,
+  "take": "T03_close",
+  "start": 4.945,
+  "end": 6.915,
+  "speech_s": 1.56,
+  "letters": 24,
+  "lps": 15.37,
+  "text": "Real rizz? It's just curiosity.",
+  "flag": false
+ }
+]

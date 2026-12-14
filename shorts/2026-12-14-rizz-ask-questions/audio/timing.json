@@ -1,0 +1,89 @@
+{
+  "total_duration": 28.029,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Your rizz isn't broken. Your questions are.",
+      "vo": "Your rizz isn't broken. Your questions are.",
+      "start": 0.9,
+      "end": 2.839,
+      "duration": 1.939
+    },
+    {
+      "id": 2,
+      "scene": "T02_study",
+      "caption": "Harvard researchers studied real speed dates.",
+      "vo": "Harvard researchers studied real speed dates.",
+      "start": 3.039,
+      "end": 5.179,
+      "duration": 2.14
+    },
+    {
+      "id": 3,
+      "scene": "T02_study",
+      "caption": "In one study, people who asked more follow-up questions got more second dates.",
+      "vo": "In one study, people who asked more follow-up questions got more second dates.",
+      "start": 5.479,
+      "end": 9.987,
+      "duration": 4.509
+    },
+    {
+      "id": 4,
+      "scene": "T02_study",
+      "caption": "Not louder. Not smoother. Just more curious.",
+      "vo": "Not louder. Not smoother. Just more curious.",
+      "start": 10.287,
+      "end": 12.394,
+      "duration": 2.106
+    },
+    {
+      "id": 5,
+      "scene": "T02_study",
+      "caption": "Why? Talking about yourself lights up the brain's reward system.",
+      "vo": "Why? Talking about yourself lights up the brain's reward system.",
+      "start": 12.694,
+      "end": 15.834,
+      "duration": 3.14
+    },
+    {
+      "id": 6,
+      "scene": "T02_study",
+      "caption": "So when you ask, and really listen, people feel seen.",
+      "vo": "So when you ask, and really listen, people feel seen.",
+      "start": 16.134,
+      "end": 18.482,
+      "duration": 2.348
+    },
+    {
+      "id": 7,
+      "scene": "T03_close",
+      "caption": "Try it tonight. Ask one follow-up question.",
+      "vo": "Try it tonight. Ask one follow-up question.",
+      "start": 18.782,
+      "end": 20.988,
+      "duration": 2.206
+    },
+    {
+      "id": 8,
+      "scene": "T03_close",
+      "caption": "No lines. No tricks. Just attention.",
+      "vo": "No lines. No tricks. Just attention.",
+      "start": 21.288,
+      "end": 23.119,
+      "duration": 1.83
+    },
+    {
+      "id": 9,
+      "scene": "T03_close",
+      "caption": "Real rizz? It's just curiosity.",
+      "vo": "Real rizz? It's just curiosity.",
+      "start": 23.419,
+      "end": 25.029,
+      "duration": 1.61
+    }
+  ]
+}

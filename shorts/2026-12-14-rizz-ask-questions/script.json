@@ -1,0 +1,96 @@
+{
+ "title": "Your rizz isn't broken. Your questions are.",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Your rizz isn't broken. Your questions are.",
+     "spoken": "Your rizz isn't broken. Your questions are.",
+     "hero": "title",
+     "typed": "RIZZ / QUESTIONS",
+     "gap_after": 0.2
+    }
+   ]
+  },
+  {
+   "take": "T02_study",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Harvard researchers studied real speed dates.",
+     "spoken": "Harvard researchers studied real speed dates.",
+     "hero": "card SPEED DATES",
+     "typed": "SPEED DATES",
+     "gap_after": 0.3
+    },
+    {
+     "id": 3,
+     "text": "In one study, people who asked more follow-up questions got more second dates.",
+     "spoken": "In one study, people who asked more follow-up questions got more second dates.",
+     "hero": "card + counter",
+     "typed": "FOLLOW-UP QUESTIONS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 4,
+     "text": "Not louder. Not smoother. Just more curious.",
+     "spoken": "Not louder. Not smoother. Just more curious.",
+     "hero": "three words",
+     "typed": "LOUDER SMOOTHER CURIOUS",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "Why? Talking about yourself lights up the brain's reward system.",
+     "spoken": "Why? Talking about yourself lights up the brain's reward system.",
+     "hero": "card ABOUT ME",
+     "typed": "ABOUT ME",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "So when you ask, and really listen, people feel seen.",
+     "spoken": "So when you ask, and really listen, people feel seen.",
+     "hero": "card LISTEN",
+     "typed": "ASK + LISTEN",
+     "gap_after": 0.3
+    }
+   ]
+  },
+  {
+   "take": "T03_close",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Try it tonight. Ask one follow-up question.",
+     "spoken": "Try it tonight. Ask one follow-up question.",
+     "hero": "counter 1",
+     "typed": "1",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "No lines. No tricks. Just attention.",
+     "spoken": "No lines. No tricks. Just attention.",
+     "hero": "big text",
+     "typed": "JUST ATTENTION",
+     "gap_after": 0.3
+    },
+    {
+     "id": 9,
+     "text": "Real rizz? It's just curiosity.",
+     "spoken": "Real rizz? It's just curiosity.",
+     "hero": "pull back",
+     "typed": "CURIOSITY",
+     "gap_after": 0.1
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Huang, Yeomans, Brooks, Minson & Gino 2017, JPSP 'It doesn't hurt to ask': in speed dating, people who asked more follow-up questions were more likely to get second dates (one study + other experiments).",
+  "Tamir & Mitchell 2012, PNAS: talking about oneself activates reward-related brain regions."
+ ]
+}
