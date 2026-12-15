@@ -33,3 +33,5 @@
 | 2026-12-14 | POSTED Why Your Rizz Isn't Broken (follow-up questions: Huang et al. 2017, Tamir & Mitchell 2012) | no YouTube (documentary-only now) | https://www.instagram.com/reel/Dg7zR62h92z/ (+ cover story; Facebook skipped, not connected) |
 
 | 2026-12-15 | Why First Impressions Take 0.1 Seconds (Willis & Todorov 2006; v5 bright mix, cinematic-film) | no YouTube; ready, posts 15 Dec 8:41 PM PKT Instagram | |
+
+| 2026-12-15 | POSTED Why First Impressions Take 0.1 Seconds (Willis & Todorov 2006; v5 bright mix, cinematic-film) | no YouTube (documentary-only now) | https://www.instagram.com/reel/Dg-YG-OBXNf/ (+ cover story; Facebook skipped, not connected) |
