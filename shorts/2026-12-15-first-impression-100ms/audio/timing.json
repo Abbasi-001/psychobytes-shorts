@@ -1,0 +1,98 @@
+{
+  "total_duration": 29.708,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "They judged you in a tenth of a second.",
+      "vo": "They judged you in a tenth of a second.",
+      "start": 0.9,
+      "end": 2.423,
+      "duration": 1.523
+    },
+    {
+      "id": 2,
+      "scene": "T02_study",
+      "caption": "Before hello. Before your best joke.",
+      "vo": "Before hello. Before your best joke.",
+      "start": 2.673,
+      "end": 4.497,
+      "duration": 1.824
+    },
+    {
+      "id": 3,
+      "scene": "T02_study",
+      "caption": "Princeton researchers showed strangers a face for just one tenth of a second.",
+      "vo": "Princeton researchers showed strangers a face for just one tenth of a second.",
+      "start": 4.747,
+      "end": 8.81,
+      "duration": 4.063
+    },
+    {
+      "id": 4,
+      "scene": "T02_study",
+      "caption": "Then people rated it: trustworthy, likeable, capable.",
+      "vo": "Then people rated it: trustworthy, likeable, capable.",
+      "start": 9.06,
+      "end": 11.752,
+      "duration": 2.692
+    },
+    {
+      "id": 5,
+      "scene": "T02_study",
+      "caption": "Those instant ratings lined up closely with ratings from people who had unlimited time.",
+      "vo": "Those instant ratings lined up closely with ratings from people who had unlimited time.",
+      "start": 12.002,
+      "end": 16.986,
+      "duration": 4.984
+    },
+    {
+      "id": 6,
+      "scene": "T02_study",
+      "caption": "Fast. And often unfair.",
+      "vo": "Fast. And often unfair.",
+      "start": 17.236,
+      "end": 18.28,
+      "duration": 1.044
+    },
+    {
+      "id": 7,
+      "scene": "T03_tips",
+      "caption": "So control what you can.",
+      "vo": "So control what you can.",
+      "start": 18.53,
+      "end": 19.654,
+      "duration": 1.124
+    },
+    {
+      "id": 8,
+      "scene": "T03_tips",
+      "caption": "Clean clothes. Fresh breath. Tidy hair. A real smile.",
+      "vo": "Clean clothes. Fresh breath. Tidy hair. A real smile.",
+      "start": 19.904,
+      "end": 22.56,
+      "duration": 2.655
+    },
+    {
+      "id": 9,
+      "scene": "T03_tips",
+      "caption": "That's not vanity. It tells people you care.",
+      "vo": "That's not vanity. It tells people you care.",
+      "start": 22.81,
+      "end": 24.889,
+      "duration": 2.08
+    },
+    {
+      "id": 10,
+      "scene": "T03_tips",
+      "caption": "So make that tenth of a second count.",
+      "vo": "So make that tenth of a second count.",
+      "start": 25.139,
+      "end": 26.708,
+      "duration": 1.568
+    }
+  ]
+}

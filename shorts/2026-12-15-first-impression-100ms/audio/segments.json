@@ -1,0 +1,74 @@
+{
+ "segments": [
+  {
+   "id": 1,
+   "scene": "T01_hook",
+   "caption": "They judged you in a tenth of a second.",
+   "vo": "They judged you in a tenth of a second.",
+   "gap_after": 0.25
+  },
+  {
+   "id": 2,
+   "scene": "T02_study",
+   "caption": "Before hello. Before your best joke.",
+   "vo": "Before hello. Before your best joke.",
+   "gap_after": 0.25
+  },
+  {
+   "id": 3,
+   "scene": "T02_study",
+   "caption": "Princeton researchers showed strangers a face for just one tenth of a second.",
+   "vo": "Princeton researchers showed strangers a face for just one tenth of a second.",
+   "gap_after": 0.25
+  },
+  {
+   "id": 4,
+   "scene": "T02_study",
+   "caption": "Then people rated it: trustworthy, likeable, capable.",
+   "vo": "Then people rated it: trustworthy, likeable, capable.",
+   "gap_after": 0.25
+  },
+  {
+   "id": 5,
+   "scene": "T02_study",
+   "caption": "Those instant ratings lined up closely with ratings from people who had unlimited time.",
+   "vo": "Those instant ratings lined up closely with ratings from people who had unlimited time.",
+   "gap_after": 0.25
+  },
+  {
+   "id": 6,
+   "scene": "T02_study",
+   "caption": "Fast. And often unfair.",
+   "vo": "Fast. And often unfair.",
+   "gap_after": 0.25
+  },
+  {
+   "id": 7,
+   "scene": "T03_tips",
+   "caption": "So control what you can.",
+   "vo": "So control what you can.",
+   "gap_after": 0.25
+  },
+  {
+   "id": 8,
+   "scene": "T03_tips",
+   "caption": "Clean clothes. Fresh breath. Tidy hair. A real smile.",
+   "vo": "Clean clothes. Fresh breath. Tidy hair. A real smile.",
+   "gap_after": 0.25
+  },
+  {
+   "id": 9,
+   "scene": "T03_tips",
+   "caption": "That's not vanity. It tells people you care.",
+   "vo": "That's not vanity. It tells people you care.",
+   "gap_after": 0.25
+  },
+  {
+   "id": 10,
+   "scene": "T03_tips",
+   "caption": "So make that tenth of a second count.",
+   "vo": "So make that tenth of a second count.",
+   "gap_after": 1.2
+  }
+ ]
+}

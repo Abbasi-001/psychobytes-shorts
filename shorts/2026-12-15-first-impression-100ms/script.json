@@ -1,0 +1,100 @@
+{
+ "title": "First impressions take 0.1 seconds",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "They judged you in a tenth of a second.",
+     "spoken": "They judged you in a tenth of a second.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T02_study",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Before hello. Before your best joke.",
+     "spoken": "Before hello. Before your best joke.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "Princeton researchers showed strangers a face for just one tenth of a second.",
+     "spoken": "Princeton researchers showed strangers a face for just one tenth of a second.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "Then people rated it: trustworthy, likeable, capable.",
+     "spoken": "Then people rated it: trustworthy, likeable, capable.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 5,
+     "text": "Those instant ratings lined up closely with ratings from people who had unlimited time.",
+     "spoken": "Those instant ratings lined up closely with ratings from people who had unlimited time.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "Fast. And often unfair.",
+     "spoken": "Fast. And often unfair.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 0.25
+    }
+   ]
+  },
+  {
+   "take": "T03_tips",
+   "lines": [
+    {
+     "id": 7,
+     "text": "So control what you can.",
+     "spoken": "So control what you can.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 8,
+     "text": "Clean clothes. Fresh breath. Tidy hair. A real smile.",
+     "spoken": "Clean clothes. Fresh breath. Tidy hair. A real smile.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 9,
+     "text": "That's not vanity. It tells people you care.",
+     "spoken": "That's not vanity. It tells people you care.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 10,
+     "text": "So make that tenth of a second count.",
+     "spoken": "So make that tenth of a second count.",
+     "hero": "scene",
+     "typed": "",
+     "gap_after": 1.2
+    }
+   ]
+  }
+ ]
+}

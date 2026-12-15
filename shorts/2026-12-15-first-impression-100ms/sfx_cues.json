@@ -1,0 +1,411 @@
+{
+ "duration": 29.708,
+ "cues": [
+  {
+   "type": "pop",
+   "t": 0.05,
+   "gain": 0.5
+  },
+  {
+   "type": "tick",
+   "t": 0.5,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "t": 0.7,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "t": 0.9,
+   "gain": 0.4
+  },
+  {
+   "type": "thud",
+   "t": 1.143,
+   "gain": 0.7
+  },
+  {
+   "type": "swipe",
+   "t": 2.473,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 2.923,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 3.09,
+   "gain": 0.6
+  },
+  {
+   "type": "tap",
+   "t": 3.373,
+   "gain": 0.6
+  },
+  {
+   "type": "tap",
+   "t": 3.553,
+   "gain": 0.6
+  },
+  {
+   "type": "tap",
+   "t": 3.733,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 4.285,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 4.497,
+   "gain": 0.25
+  },
+  {
+   "type": "swipe",
+   "t": 4.547,
+   "gain": 0.35
+  },
+  {
+   "type": "send",
+   "t": 4.585,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 4.847,
+   "gain": 0.5
+  },
+  {
+   "type": "thud",
+   "t": 4.985,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 7.072,
+   "gain": 0.7
+  },
+  {
+   "type": "flash",
+   "t": 7.072,
+   "gain": 0.5
+  },
+  {
+   "type": "thud",
+   "t": 7.961,
+   "gain": 0.6
+  },
+  {
+   "type": "flash",
+   "t": 8.472,
+   "gain": 0.5
+  },
+  {
+   "type": "swipe",
+   "t": 8.86,
+   "gain": 0.35
+  },
+  {
+   "type": "ting",
+   "t": 9.26,
+   "gain": 0.35
+  },
+  {
+   "type": "ting",
+   "t": 9.38,
+   "gain": 0.39999999999999997
+  },
+  {
+   "type": "ting",
+   "t": 9.5,
+   "gain": 0.44999999999999996
+  },
+  {
+   "type": "ting",
+   "t": 9.62,
+   "gain": 0.5
+  },
+  {
+   "type": "ting",
+   "t": 9.74,
+   "gain": 0.55
+  },
+  {
+   "type": "flash",
+   "t": 9.872,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 10.064,
+   "gain": 0.6
+  },
+  {
+   "type": "fill",
+   "t": 10.064,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 10.753,
+   "gain": 0.6
+  },
+  {
+   "type": "fill",
+   "t": 10.753,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 11.254,
+   "gain": 0.6
+  },
+  {
+   "type": "fill",
+   "t": 11.254,
+   "gain": 0.5
+  },
+  {
+   "type": "swipe",
+   "t": 11.802,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 12.383,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 12.633,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 12.883,
+   "gain": 0.5
+  },
+  {
+   "type": "ding",
+   "t": 13.717,
+   "gain": 0.7
+  },
+  {
+   "type": "tick",
+   "t": 13.817,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 13.937,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 14.057,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 14.177,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 14.297,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 14.417,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 14.537,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 14.657,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 14.777,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 14.897,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 15.017,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 15.137,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 15.257,
+   "gain": 0.35
+  },
+  {
+   "type": "swipe",
+   "t": 17.036,
+   "gain": 0.35
+  },
+  {
+   "type": "thud",
+   "t": 17.176,
+   "gain": 0.7
+  },
+  {
+   "type": "thud",
+   "t": 17.872,
+   "gain": 0.7
+  },
+  {
+   "type": "swipe",
+   "t": 18.33,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 18.63,
+   "gain": 0.6
+  },
+  {
+   "type": "toggle",
+   "t": 18.838,
+   "gain": 0.8
+  },
+  {
+   "type": "swipe",
+   "t": 19.704,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 20.118,
+   "gain": 0.6
+  },
+  {
+   "type": "ding",
+   "t": 20.368,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 20.895,
+   "gain": 0.6
+  },
+  {
+   "type": "ding",
+   "t": 21.145,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 21.543,
+   "gain": 0.6
+  },
+  {
+   "type": "ding",
+   "t": 21.793,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 22.126,
+   "gain": 0.6
+  },
+  {
+   "type": "ding",
+   "t": 22.376,
+   "gain": 0.5
+  },
+  {
+   "type": "swipe",
+   "t": 22.61,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "t": 22.91,
+   "gain": 0.5
+  },
+  {
+   "type": "thud",
+   "t": 23.139,
+   "gain": 0.5
+  },
+  {
+   "type": "tick",
+   "t": 23.639,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "t": 23.789,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "t": 23.939,
+   "gain": 0.4
+  },
+  {
+   "type": "blip",
+   "t": 24.484,
+   "gain": 0.7
+  },
+  {
+   "type": "thud",
+   "t": 24.584,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 24.884,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 24.889,
+   "gain": 0.25
+  },
+  {
+   "type": "swipe",
+   "t": 24.939,
+   "gain": 0.35
+  },
+  {
+   "type": "tick",
+   "t": 25.239,
+   "gain": 0.5
+  },
+  {
+   "type": "thud",
+   "t": 26.077,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "t": 27.158,
+   "gain": 0.6
+  }
+ ],
+ "room_tone": []
+}
