@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-15",
+  "taken_at": "2026-12-15T18:53+05:00",
+  "previous_snapshot": "stats/snapshot-2026-12-14.json",
+  "instagram": {
+    "account": { "followers_count": 39, "media_count": 10 },
+    "insights_note": "Media insights refused again: '(#10) Application does not have permission for this action' (tested on Apple Pay reel). Views/reach/shares/saved/reposts unavailable; using like_count/comments_count.",
+    "reels": [
+      { "id": "18138947212688911", "permalink": "https://www.instagram.com/reel/Dg7zR62h92z/", "title": "Why Your Rizz Isn't Broken", "posted": "2026-12-14T15:43Z", "likes": 2, "comments": 0 },
+      { "id": "18067807355798235", "permalink": "https://www.instagram.com/reel/Dg5Odj5zrTw/", "title": "Why Seen With No Reply Hurts", "posted": "2026-12-13T15:43Z", "likes": 16, "comments": 0 },
+      { "id": "18132326329870028", "permalink": "https://www.instagram.com/reel/Dg22pbwh1dv/", "title": "Do liars look away?", "posted": "2026-12-12T17:36Z", "likes": 6, "comments": 0 },
+      { "id": "17912742351599786", "permalink": "https://www.instagram.com/reel/Dg0E5TJKrWf/", "title": "Why you keep checking your phone", "posted": "2026-12-11T15:43Z", "likes": 21, "comments": 0 },
+      { "id": "18463647517130098", "permalink": "https://www.instagram.com/reel/DgxgIwOStsF/", "title": "Why slow walkers make you so angry", "posted": "2026-12-10T15:44Z", "likes": 10, "comments": 0 },
+      { "id": "18112298516308242", "permalink": "https://www.instagram.com/reel/Dgu7QVlBmXn/", "title": "Why you say What? then answer (echoic memory)", "posted": "2026-12-09T15:42Z", "likes": 8, "comments": 0 },
+      { "id": "17949362199364756", "permalink": "https://www.instagram.com/reel/Dgr8ZcMTxFc/", "title": "Apple Pay in Pakistan", "posted": "2026-12-08T11:55Z", "likes": 54, "comments": 16 },
+      { "id": "18128569798928214", "permalink": "https://www.instagram.com/reel/DgptuAkhGs3/", "title": "Why you overthink at night", "posted": "2026-12-07T15:08Z", "likes": 14, "comments": 4 },
+      { "id": "18032518676861091", "permalink": "https://www.instagram.com/reel/DgnLsXzMZxc/", "title": "7 psychology facts about people", "posted": "2026-12-06T15:32Z", "likes": 15, "comments": 14 },
+      { "id": "18016246097770405", "permalink": "https://www.instagram.com/reel/Dgmz5bsB2dP/", "title": "3 psychology facts about girls", "posted": "2026-12-06T12:04Z", "likes": 26, "comments": 15 }
+    ],
+    "totals": { "likes": 172, "comments": 49 }
+  },
+  "youtube": {
+    "analytics": {
+      "range": "2026-12-01..2026-12-15",
+      "totals": { "views": 1526, "likes": 24, "shares": 3, "comments": 7, "subscribersGained": 8 },
+      "note": "Channel-level totals only. Analytics lags 2-3 days; the jump from 528 (1-14 Dec) likely includes late-arriving data, so +998 is not a one-day rate."
+    },
+    "data_api": {
+      "channel": { "subscriberCount": 8, "viewCount": 15, "videoCount": 1 },
+      "videos_lookup": "0 items returned for all 6 posted YouTube IDs (same as 14 Dec)",
+      "comment_threads": "0 threads returned (allThreadsRelatedToChannelId)"
+    }
+  },
+  "combined": {
+    "views_known": 1526,
+    "views_note": "YT Analytics views only (IG views unavailable)",
+    "likes": 196,
+    "likes_note": "IG 172 + YT Analytics 24",
+    "followers_ig": 39,
+    "subscribers_yt": 8,
+    "shares_known": 3
+  },
+  "deltas_vs_2026-12-14": {
+    "yt_analytics_views": 998,
+    "yt_analytics_likes": 10,
+    "yt_analytics_comments": 2,
+    "yt_analytics_shares": 0,
+    "yt_analytics_subscribers_gained": 2,
+    "ig_likes": 6,
+    "ig_followers": 1,
+    "ig_media_count": 1,
+    "yt_subscribers_api": 0,
+    "combined_likes": 16
+  },
+  "safety_net_7pm": "IG: all viewer comments on all 10 reels already have an owner reply (nested threads checked). Null-text comments skipped (m3ow1x_y4pp3r x2, media-only). YT: no threads readable via API; Analytics reports 2 new comments, not replied (unreadable). Nothing posted to any platform in this run."
+}

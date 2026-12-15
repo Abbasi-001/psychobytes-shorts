@@ -1,0 +1,10 @@
+{
+  "date_pkt": "2026-12-15",
+  "run_time_pkt": "18:53 (7 PM safety-net run)",
+  "note": "The 6 PM reply run did not write its log for today. The 7 PM safety net checked all IG media and comments: no comment from another user is missing an owner reply. YT threads are not readable via API.",
+  "summary": {
+    "instagram": { "media_checked": 10, "comments_seen": 49, "new_replies_this_run": 0, "open_after_run": 0 },
+    "youtube": { "threads_seen": 0, "new_replies_this_run": 0, "analytics_comments_reported": 7, "note": "Analytics reports 2 new comments since 14 Dec, but the API cannot read them. Check YouTube Studio." }
+  },
+  "comments": []
+}
